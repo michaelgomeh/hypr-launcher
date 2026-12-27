@@ -43,3 +43,9 @@ Without a `keystore.properties` file, release builds are signed with the debug k
 - Most icon shapes in the icon pack are adapted from [Arcticons](https://github.com/Arcticons-Team/Arcticons). The pack's icons are shared under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
 - The font is JetBrains Mono, under the SIL Open Font License.
 - App names and logos belong to their owners. This is an independent project, not affiliated with Hyprland.
+
+## License
+
+[MIT](LICENSE): use, fork and share it, as long as you keep the copyright notice crediting Michael Gomeh.
+
+The icons in `icon-pack/` are the exception: they are shared under CC BY-SA 4.0, as described in Credits. Fonts keep their own licenses.
