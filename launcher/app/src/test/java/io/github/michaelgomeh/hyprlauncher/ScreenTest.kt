@@ -193,6 +193,16 @@ class ScreenTest {
         fun ev(act: Int, x: IntArray) = MotionEvent.obtain(t, SystemClock.uptimeMillis(), act, x[0] * dp, x[1] * dp, 0).let { a.window.decorView.dispatchTouchEvent(it) }
         ev(0, p); settle(); ev(2, q); a.reloadCalendars(); settle(); shot("group_drag"); ev(1, q); settle(); assertEquals(listOf(six[1], six[0]) + six.drop(2), apps())
     }
+    @Test fun aHoldBesideAnIconStillTakesTheIcon() {
+        val k = a.apps.all.map { it.key }; val start = Item("g1", Kind.GROUP, 2, 4, 2, 2, k.take(4), "One")
+        a.change(a.items.mapIndexed { n, _ -> if (n == 0) listOf(start) else emptyList() }); settle()
+        fun centre(n: Int): IntArray { val v = (a.desk.pages[0].tiles["g1"]!!.second as ViewGroup).getChildAt(n); val p = IntArray(2); v.getLocationInWindow(p); return intArrayOf(((p[0] + v.width / 2) / dp).toInt(), ((p[1] + v.height / 2) / dp).toInt()) }
+        val p = centre(0); val q = centre(1); swipe(f(p[0] - 24, p[1] + 24, q[0] - 24, q[1] + 24), hold = true)
+        assertEquals("the group stays", 2 to 4, a.find("g1")!!.let { it.x to it.y }); assertEquals(listOf(k[1], k[0], k[2], k[3]), a.find("g1")!!.apps)
+        // The middle, between all four icons, still takes the whole group.
+        val m = centre(0).let { x -> centre(3).let { y -> (x[0] + y[0]) / 2 to (x[1] + y[1]) / 2 } }; swipe(f(m.first, m.second, m.first, m.second - 150), hold = true)
+        assertTrue("the group moves", a.find("g1")!!.y < 4)
+    }
     @Test fun twoFingersMoveTheFocusedTile() {
         groups(); val it = a.items[0].first { i -> i.kind == Kind.GROUP }; a.tapped(it); swipe(f(250, 200, 80, 200), f(330, 200, 160, 200)); assertTrue(a.items[2].any { i -> i.id == it.id }); assertEquals(2, a.desk.current)
     }

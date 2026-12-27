@@ -238,9 +238,9 @@ class HomeActivity : Activity(), GestureRoot.Host {
         private val small = i.w * i.h == 1
         /** The app whose icon is at a point. The space around the icons, the "+N" and a one-cell group belong to the group itself. */
         fun appAt(x: Float, y: Float): String? {
-            if (small) return null; val r = dp(if (i.apps.size > 4) 28 else 38) / 2f + dp(3)
-            // Even crowded icons leave a fifth of the way between them to the group.
-            val n = views().indexOfFirst { it is AppView && kotlin.math.abs(x - (it.left + it.right) / 2f) <= minOf(r, it.width * .4f) && kotlin.math.abs(y - (it.top + it.bottom) / 2f) <= minOf(r, it.height * .4f) }; return i.apps.getOrNull(n)
+            if (small) return null; val r = dp(if (i.apps.size > 4) 28 else 38) / 2f + dp(8)
+            // Even crowded icons leave a little room between them to the group.
+            val n = views().indexOfFirst { it is AppView && kotlin.math.abs(x - (it.left + it.right) / 2f) <= minOf(r, it.width / 2f - dp(3)) && kotlin.math.abs(y - (it.top + it.bottom) / 2f) <= minOf(r, it.height / 2f - dp(3)) }; return i.apps.getOrNull(n)
         }
         init {
             background = context.box(C.alpha(C.surface, C.tile), C.outline); contentDescription = nameOf(i)
