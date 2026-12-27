@@ -174,6 +174,21 @@ class ScreenTest {
         val z = center("ag"); val pill = a.window.decorView.let { find(it) { v -> v.tag == "ws:3" }!! }; val at = IntArray(2); pill.getLocationInWindow(at)
         swipe(f(z[0], z[1], ((at[0] + pill.width / 2) / dp).toInt(), ((at[1] + pill.height / 2) / dp).toInt()), hold = true); assertTrue(a.items[3].any { it.id == "ag" }); assertEquals(3, a.desk.current)
     }
+    @Test fun iconsMoveWithinTheirGroup() {
+        groups(); val k = a.apps.all.map { it.key }
+        fun apps() = a.find("g2")!!.apps
+        fun at(n: Int): IntArray { val v = (a.desk.pages[0].tiles["g2"]!!.second as ViewGroup).getChildAt(n); val p = IntArray(2); v.getLocationInWindow(p); return intArrayOf(((p[0] + v.width / 2) / dp).toInt(), ((p[1] + v.height / 2) / dp).toInt()) }
+        fun drag(from: Int, to: Int) { val p = at(from); val q = at(to); swipe(f(p[0], p[1], q[0], q[1]), hold = true) }
+        val six = k.drop(4).take(6); val place = a.find("g2")!!.let { it.x to it.y }
+        drag(0, 4); assertEquals(listOf(six[1], six[2], six[3], six[4], six[0], six[5]), apps()); assertNull(a.panel); assertEquals("the group stays", place, a.find("g2")!!.let { it.x to it.y }); shot("group_moved")
+        drag(4, 0); assertEquals(six, apps())
+        drag(1, 1); assertEquals("a hold without moving shows its menu", "app", a.panel); assertEquals(six[1], a.sheets.about); a.closePanel(); settle()
+        a.store.set("locked", true); drag(0, 2); assertEquals(six, apps()); a.closePanel(); a.store.set("locked", false); settle()
+        // A calendar update in the middle of a drag must not drop the icon.
+        val p = at(0); val q = at(1); val t = SystemClock.uptimeMillis()
+        fun ev(act: Int, x: IntArray) = MotionEvent.obtain(t, SystemClock.uptimeMillis(), act, x[0] * dp, x[1] * dp, 0).let { a.window.decorView.dispatchTouchEvent(it) }
+        ev(0, p); settle(); ev(2, q); a.reloadCalendars(); settle(); shot("group_drag"); ev(1, q); settle(); assertEquals(listOf(six[1], six[0]) + six.drop(2), apps())
+    }
     @Test fun twoFingersMoveTheFocusedTile() {
         groups(); val it = a.items[0].first { i -> i.kind == Kind.GROUP }; a.tapped(it); swipe(f(250, 200, 80, 200), f(330, 200, 160, 200)); assertTrue(a.items[2].any { i -> i.id == it.id }); assertEquals(2, a.desk.current)
     }

@@ -455,15 +455,46 @@ class HomeActivity : Activity(), GestureRoot.Host {
     /** The app in a group that the finger went down on. */
     private var member: String? = null
     private fun options(i: Item) { val k = member; if (k != null && apps[k] != null) sheets.member(i.id, k) else panel("item") }
+    /** An icon held inside a group: where the finger took it, and the place it would take now. */
+    private class Member(val group: GroupView, val icon: View, val icons: List<View>, val from: Int, val x: Float, val y: Float) { var to = from }
+    private var inner: Member? = null
+    /** An icon with others beside it is picked up alone. The space around the icons picks up the whole group. */
+    private fun liftMember(i: Item, x: Float, y: Float): Boolean {
+        val k = member ?: return false; val g = desk.pages[desk.current].tiles[i.id]?.second as? GroupView ?: return false
+        val icons = g.views().filterIsInstance<AppView>(); val from = g.i.apps.indexOf(k); if (icons.size < 2 || from !in icons.indices) return false
+        val v = icons[from]; inner = Member(g, v, icons, from, x, y); focus = i.id; mark()
+        v.translationZ = dp(8).toFloat(); v.animate().scaleX(1.2f).scaleY(1.2f).setDuration(120).start(); return true
+    }
+    /** The held icon follows the finger inside its group and the others make room for it. */
+    private fun dragMember(m: Member, x: Float, y: Float) {
+        val v = m.icon; val g = m.group
+        v.translationX = (x - m.x).coerceIn(-v.left.toFloat(), maxOf(0, g.width - v.right) + 0f); v.translationY = (y - m.y).coerceIn(-v.top.toFloat(), maxOf(0, g.height - v.bottom) + 0f)
+        val cx = v.left + v.translationX; val cy = v.top + v.translationY
+        val to = m.icons.indices.minBy { val o = m.icons[it]; (o.left - cx) * (o.left - cx) + (o.top - cy) * (o.top - cy) }; if (to == m.to) return; m.to = to
+        val order = m.icons.toMutableList().apply { add(to, removeAt(m.from)) }
+        order.forEachIndexed { n, o -> if (o !== v) { val bx = (m.icons[n].left - o.left).toFloat(); val by = (m.icons[n].top - o.top).toFloat(); if (animations(this)) o.animate().translationX(bx).translationY(by).setDuration((140 * Motion.speed).toLong()).start() else { o.translationX = bx; o.translationY = by } } }
+    }
+    private fun dropMember(m: Member, moved: Boolean) {
+        val g = m.group.i; val to = m.to; settleMember()
+        if (!moved) return options(g)
+        if (to == m.from) return
+        views.remove(g.id); change(items.map { l -> l.map { o -> if (o.id != g.id) o else o.copy(apps = o.apps.toMutableList().apply { add(to, removeAt(m.from)) }) } })
+    }
+    private fun settleMember() {
+        val m = inner ?: return; inner = null
+        m.icons.forEach { it.animate().cancel(); it.translationX = 0f; it.translationY = 0f; it.translationZ = 0f; it.scaleX = 1f; it.scaleY = 1f }
+    }
     override fun lift(item: Item, x: Float, y: Float) {
         val spot = toPage(x, y); member = (desk.pages[desk.current].tiles[item.id]?.second as? GroupView)?.let { it.appAt(spot.first - it.left, spot.second - it.top) }
         if (store.on("locked")) { focus = item.id; mark(); still = true; return }
+        if (liftMember(item, x, y)) return
         val p = desk.pages[desk.current]; val now = p.tiles[item.id]?.first ?: item; held = now; focus = item.id; mark()
         val (a, b) = toPage(x, y); grabX = p.cellX(a) - now.x; grabY = p.cellY(b) - now.y; p.tiles[item.id]?.second?.alpha = .3f
         ghost.text = nameOf(item); ghost.visibility = View.VISIBLE; p.grid = true; drag(x, y)
     }
     override fun drag(x: Float, y: Float) {
         dockHeld?.let { return dragDock(it, x) }
+        inner?.let { return dragMember(it, x, y) }
         val i = held ?: return; lastX = x; lastY = y; val p = desk.pages[desk.current]; p.grid = true; ghost.translationX = (x - ghost.width / 2).coerceIn(0f, maxOf(0f, root.width - ghost.width.toFloat())); ghost.translationY = y - ghost.height - dp(20)
         overWs = (barView(x, y, "ws:")?.tag as? String)?.drop(3)?.toInt(); val dock = if (i.kind == Kind.APP) overDock(x, y) else null; if (!onBar(x, y)) edge(x) else edge(root.width / 2f)
         ghost.text = overWs?.takeIf { it != desk.current }?.let { "Move to " + store.wsName(it) } ?: if (dock != null) "Put in the dock" else nameOf(i)
@@ -472,6 +503,7 @@ class HomeActivity : Activity(), GestureRoot.Host {
     }
     override fun drop(x: Float, y: Float, moved: Boolean) {
         dockHeld?.let { return dropDock(it, moved) }
+        inner?.let { return dropMember(it, moved) }
         if (still) { still = false; if (!moved) find(focus)?.let(::options); return }
         val i = held ?: return; val t = desk.pages[desk.current].target; val ws = overWs; val dock = if (i.kind == Kind.APP) overDock(x, y) else null; cancelDrag()
         if (!moved) return if (i.kind == Kind.WIDGET || i.kind == Kind.AGENDA || i.kind == Kind.MONTH) panel("resize") else options(i)
@@ -505,7 +537,7 @@ class HomeActivity : Activity(), GestureRoot.Host {
         }
         views.remove(on.id); focus = g.id; change(items.mapIndexed { n, l -> if (n == desk.current) l.filter { it.id != i.id && it.id != on.id } + g else l.filter { it.id != i.id } })
     }
-    override fun cancelDrag() { if (dockHeld != null) { dockHeld = null; drawBar() }; held?.let { h -> desk.pages.forEach { it.tiles[h.id]?.second?.alpha = 1f } }; held = null; still = false; side = 0; ui.removeCallbacks(flip); overWs = null; ghost.visibility = View.GONE; desk.pages.forEach { it.target = null; it.grid = false } }
+    override fun cancelDrag() { settleMember(); if (dockHeld != null) { dockHeld = null; drawBar() }; held?.let { h -> desk.pages.forEach { it.tiles[h.id]?.second?.alpha = 1f } }; held = null; still = false; side = 0; ui.removeCallbacks(flip); overWs = null; ghost.visibility = View.GONE; desk.pages.forEach { it.target = null; it.grid = false } }
 
     // ---- widgets ----
     fun addWidget(p: AppWidgetProviderInfo, to: String = "tile") {
