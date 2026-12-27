@@ -16,8 +16,8 @@ android {
         applicationId = "io.github.michaelgomeh.hyprlauncher"
         minSdk = 31
         targetSdk = 36
-        versionCode = 16
-        versionName = "0.16"
+        versionCode = 17
+        versionName = "0.16.1"
     }
     signingConfigs {
         if (keys.isNotEmpty()) create("own") {
