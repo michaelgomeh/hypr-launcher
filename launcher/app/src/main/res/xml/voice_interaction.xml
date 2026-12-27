@@ -1,0 +1,5 @@
+<voice-interaction-service xmlns:android="http://schemas.android.com/apk/res/android"
+    android:sessionService="io.github.michaelgomeh.hyprlauncher.AssistSessionService"
+    android:recognitionService="io.github.michaelgomeh.hyprlauncher.RecognitionProxy"
+    android:settingsActivity="io.github.michaelgomeh.hyprlauncher.HomeActivity"
+    android:supportsAssist="true" />

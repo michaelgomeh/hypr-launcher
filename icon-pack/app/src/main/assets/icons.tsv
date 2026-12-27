@@ -1,0 +1,1902 @@
+i_whatsapp	WhatsApp	com.whatsapp
+i_facebook	Facebook	com.facebook.katana
+i_youtube	YouTube	com.google.android.youtube
+i_google_photos	Google Photos	com.google.android.apps.photos
+i_google_messages	Google Messages	com.google.android.apps.messaging
+i_google_chrome	Google Chrome	com.android.chrome
+i_google	Google	com.google.android.googlequicksearchbox
+i_google_maps	Google Maps	com.google.android.apps.maps
+i_google_keyboard	Gboard	com.google.android.inputmethod.latin
+i_google_mail	Gmail	com.google.android.gm com.google.android.gm.lite
+i_google_meet	Google Meet	com.google.android.apps.tachyon
+i_google_drive	Google Drive	com.google.android.apps.docs
+i_androidauto	Android Auto	com.google.android.projection.gearhead
+i_calendar_google_31	Google Calendar	com.google.android.calendar
+i_google_tv	Google TV	com.google.android.videos
+i_google_digital_wellbeing	Digital Wellbeing	com.google.android.apps.wellbeing
+i_instagram	Instagram	com.instagram.android
+i_facebook_messenger	Messenger	com.facebook.orca com.facebook.talk
+i_google_phone	Phone by Google	com.google.android.dialer
+i_google_play_games	Google Play Games	com.google.android.play.games
+i_folder	Files by Google	com.google.android.apps.nbu.files com.sec.android.app.myfiles com.alphainventor.filemanager
+i_youtube_music	YouTube Music	com.google.android.apps.youtube.music
+i_google_music	YouTube Music	com.google.android.music
+i_microsoft_onedrive	Microsoft OneDrive	com.microsoft.skydrive
+i_google_contacts	Contacts	com.google.android.contacts
+i_google_assistant	Google Assistant	com.google.android.apps.googleassistant com.google.android.apps.assistant
+i_device_care	Device Care	com.samsung.android.lool
+i_clock	Clock	com.sec.android.app.clockpackage com.google.android.deskclock com.coloros.alarmclock
+i_free_fire	Free Fire	com.dts.freefireth
+i_flipkart	Flipkart Online Shopping App	com.flipkart.android
+i_tiktok	TikTok	com.zhiliaoapp.musically com.ss.android.ugc.trill
+i_openai_chatgpt	ChatGPT	com.openai.chatgpt
+i_roblox	Roblox	com.roblox.client
+i_google_gemini	Google Gemini	com.google.android.apps.bard
+i_duolingo	Duolingo	com.duolingo
+i_pubg_mobile	PUBG MOBILE	com.tencent.ig com.tencent.iglite
+i_subwaysurf	Subway Surfers	com.kiloo.subwaysurf
+i_snapchat	Snapchat	com.snapchat.android
+i_facebook_lite	Facebook Lite	com.facebook.lite
+i_candy_crush_saga	Candy Crush Saga	com.king.candycrushsaga
+i_spotify	Spotify	com.spotify.music com.spotify.tv.android
+i_8_ball_pool	8 Ball Pool	com.miniclip.eightballpool com.forthblue.pool com.billiards.shooting.ball.pool
+i_phone	Truecaller	com.truecaller
+i_whatsapp_business	WhatsApp Business	com.whatsapp.w4b
+i_x_twitter	X	com.twitter.android
+i_uc_browser	UC Browser-Safe, Fast, Private	com.UCMobile.intl
+i_uber	Uber	com.ubercab
+i_microsoft_word	Microsoft Word	com.microsoft.office.word
+i_telegram	Telegram	org.telegram.messenger org.thunderdog.challegram
+i_talking_tom	My Talking Tom	com.outfit7.mytalkingtomfree
+i_netflix	Netflix	com.netflix.mediaclient
+i_viber	Rakuten Viber Messenger	com.viber.voip
+i_notes	Samsung Notes	com.samsung.android.app.notes
+i_jiohotstar	JioHotstar	in.startv.hotstar
+i_phonepe	PhonePe UPI Payments, Loan App	com.phonepe.app
+i_mx	MX Player	com.mxtech.videoplayer.ad
+i_talking_angela	My Talking Angela	com.outfit7.mytalkingangelafree
+i_shein	SHEIN-Shopping Online	com.zzkko
+i_line	LINE	jp.naver.line.android
+i_temu	Temu	com.einnovation.temu
+i_capcut	CapCut	com.lemon.lvoverseas
+i_google_pay	Google Pay	com.google.android.apps.nbu.paisa.user
+i_picsart	Picsart AI Photo Editor, Video	com.picsart.studio
+i_tiktok_lite	TikTok Lite	com.zhiliaoapp.musically.go com.ss.android.ugc.tiktok.lite
+i_pinterest	Pinterest	com.pinterest
+i_likee	Likee-Live, Chat & Party Games	video.like
+i_pou	Pou	me.pou.app
+i_microsoft_outlook	Microsoft Outlook	com.microsoft.office.outlook
+i_hill_climb_racing	Hill Climb Racing	com.fingersoft.hillclimb
+i_ludo_king	Ludo King	com.ludo.king
+i_microsoft_excel	Microsoft Excel	com.microsoft.office.excel
+i_temple_run	Temple Run 2	com.imangi.templerun2
+i_microsoft_365	Microsoft Copilot	com.microsoft.office.officehubrow
+i_imo	imo-International Calls & Chat	com.imo.android.imoim
+i_google_translate	Google Translate	com.google.android.apps.translate
+i_talking_tom_2	My Talking Tom 2	com.outfit7.mytalkingtom2
+i_block_blast_adventure_master	Block Blast!	com.block.juggle
+i_samsung_browser	Samsung Browser	com.sec.android.app.sbrowser
+i_smartthings	SmartThings	com.samsung.android.oneconnect
+i_phoenix	Phoenix	com.transsion.phoenix
+i_amazon_shopping	Amazon Shopping	com.amazon.mShop.android.shopping
+i_swiftkey	Microsoft SwiftKey AI Keyboard	com.touchtype.swiftkey
+i_zoom	Zoom Workplace	us.zoom.videomeetings
+i_folder_8ba4b0	File Manager	com.mi.android.globalFileexplorer com.transsion.filemanagerx
+i_microsoft_powerpoint	Microsoft PowerPoint	com.microsoft.office.powerpoint
+i_google_home	Google Home	com.google.android.apps.chromecast.app
+i_linkedin	LinkedIn	com.linkedin.android
+i_google_play_books	Google Play Books & Audiobooks	com.google.android.apps.books
+i_google_docs	Google Docs	com.google.android.apps.docs.editors.docs
+i_hpprinteraio	HP Print Service Plugin	com.hp.android.printservice
+i_music	Mi Music	com.miui.player com.media.music.mp3.musicplayer com.realme.as.music music.musicplayer mymusic.offlinemusicplayer.mp3player.playmusic musicplayer.hdvideoplayer.backgroundmusic suamusica.suamusicaapp
+i_google_lens	Google Lens	com.google.ar.lens
+i_instagram_lite	Instagram Lite	com.instagram.lite
+i_google_sheets	Google Sheets	com.google.android.apps.docs.editors.sheets
+i_google_keep	Google Keep	com.google.android.keep
+i_mail	Samsung Email	com.samsung.android.email.provider
+i_shareme	ShareMe	com.xiaomi.midrop
+i_dropbox	Dropbox	com.dropbox.android
+i_google_wallet	Google Wallet	com.google.android.apps.walletnfcrel
+i_google_8ba4b0	Google Go	com.google.android.apps.searchlite
+i_google_newsstand	Google News	com.google.android.apps.magazines
+i_samsung_members	Samsung Members	com.samsung.android.voc
+i_galaxywearable	Galaxy Wearable	com.samsung.android.app.watchmanager
+i_pemutar_visha	Visha-Video Player All Formats	com.transsion.magicshow
+i_google_find_device	Google’s Find Hub	com.google.android.apps.adm
+i_samsung_health	Samsung Health	com.sec.android.app.shealth
+i_microsoft_onenote	Microsoft OneNote	com.microsoft.office.onenote
+i_microsoft_yourphone	Link to Windows	com.microsoft.appmanager
+i_browser	Mi Browser	com.mi.globalbrowser
+i_weather	Weather	com.miui.weather2 com.inmobi.weather com.wetter.androidclient
+i_mi_video	Mi Video-Short Video Download	com.miui.videoplayer
+i_calculator	Samsung Calculator	com.sec.android.app.popupcalculator com.google.android.calculator
+i_google_one	Google One	com.google.android.apps.subscriptions.red
+i_app_vault	App Vault	com.mi.android.globalminusscreen com.mi.globalminusscreen
+i_samsung_music	Samsung Music	com.sec.android.app.music
+i_weather_c4b28a	Moto Widget	com.motorola.timeweatherwidget com.rlk.weathers
+i_google_slides	Google Slides	com.google.android.apps.docs.editors.slides
+i_google_gallery_go	Gallery	com.google.android.apps.photosgo
+i_samsung_smart_switch	Samsung Smart Switch Mobile	com.sec.android.easyMover
+i_easyshare	EasyShare	com.vivo.easyshare
+i_samsung_print_service_plugin	Samsung Print Service Plugin	com.sec.app.samsungprintservice
+i_calculator_8ba4b0	Calculator	com.miui.calculator com.asus.calculator
+i_mapsgo	Google Maps Go	com.google.android.apps.mapslite
+i_carlcare	Carlcare	com.transsion.carlcare
+i_wallpapers	Wallpapers	com.google.android.apps.wallpaper com.wave.livewallpaper com.wave.keyboard.theme.diamondanimatedkeyboard
+i_gravadordevoz	Voice Recorder	com.sec.android.app.voicenote
+i_vivocom	vivo Store	com.vivo.website
+i_live_transcribe	Live Transcribe & Notification	com.google.audio.hearing.visualization.accessibility.scribe
+i_voice_access	Voice Access	com.google.android.apps.accessibility.voiceaccess
+i_vivo_themes	Themes	com.bbk.theme
+i_music_938aa9	Music	com.heytap.music com.youmusic.magictiles media.music.musicplayer com.sonyericsson.music com.oppo.music com.eliferun.music com.jazarimusic.voloco
+i_browser_a292a3	Internet Browser	com.heytap.browser
+i_phone_manager	Phone Manager	com.coloros.phonemanager
+i_motonotifications	Motorola Notifications	com.motorola.ccc.notification
+i_feedback	Device Help	com.motorola.genie
+i_calendar_31	Samsung Calendar	com.samsung.android.calendar
+i_mediaplayer	Videos	com.coloros.video
+i_folder_87a987	My Files	com.coloros.filemanager
+i_games	Games	com.oplus.games
+i_weather_8ba4b0	Weather	com.coloros.weather2 com.handmark.expressweather com.macropinch.swan
+i_gallery	OPPO Photos	com.coloros.gallery3d
+i_theme_store	Theme Store	com.oplus.themestore
+i_theme_store_c4b28a	Theme	com.heytap.themestore
+i_clash_of_clans	Clash of Clans	com.supercell.clashofclans
+i_clash_royale	Clash Royale	com.supercell.clashroyale
+i_mobile_legends_bang_bang	Mobile Legends	com.mobile.legends
+i_free_fire_max	Free Fire MAX	com.dts.freefiremax
+i_lazada	Lazada 11.11 Greatest Sale	com.lazada.android
+i_mercado_libre	Mercado Libre	com.mercadolibre
+i_canva	Canva	com.canva.editor
+i_myjio	MyJio	com.jio.myjio
+i_brawlstars	Brawl Stars	com.supercell.brawlstars
+i_inshot	Video Editor & Maker	com.camerasideas.instashot
+i_paytm	Paytm	net.one97.paytm
+i_fifa_mobile	EA SPORTS FC Soccer Mobile 27	com.ea.gp.fifamobile
+i_sniper	Sniper 3D：Gun Shooting Games	com.fungames.sniper3d
+i_zedge	Zedge Wallpapers & Ringtones	net.zedge.android
+i_aliexpress	AliExpress	com.alibaba.aliexpresshd ru.aliexpress.buyer
+i_pokemon_go	Pokémon GO	com.nianticlabs.pokemongo
+i_wish	Wish	com.contextlogic.wish
+i_amongus	Among Us	com.innersloth.spacemafia
+i_homescapes	Homescapes	com.playrix.homescapes
+i_gardenscapes	Gardenscapes	com.playrix.gardenscapes
+i_township	Township	com.playrix.township
+i_shazam	Shazam	com.shazam.android
+i_vivavideo	VivaVideo	com.quvideo.xiaoying
+i_asphalt_8	Asphalt 8	com.gameloft.android.ANMP.GloftA8HM
+i_kwai	Kwai	com.kwai.video
+i_amazon_shopping_938aa9	Amazon India Shop, Pay, miniTV	in.amazon.mShop.android.shopping
+i_turbo_vpn	Turbo VPN	free.vpn.unblock.proxy.turbovpn free.vpn.unblock.proxy.turbovpn.lite
+i_opera_mini	Opera Mini	com.opera.mini.native
+i_tinder	Tinder	com.tinder
+i_jiosaavn	JioSaavn	com.jio.media.jiobeats
+i_android_lordsmobile	Lords Mobile	com.igg.android.lordsmobile
+i_waze	Waze Navigation & Live Traffic	com.waze
+i_microsoft_teams	Microsoft Teams	com.microsoft.teams
+i_traffic_rider	Traffic Rider	com.skgames.trafficrider
+i_candy_crush_soda	Candy Crush Soda Saga	com.king.candycrushsodasaga
+i_snackvideo	SnackVideo	com.kwai.bulldog
+i_adobe_acrobat	Acrobat Reader	com.adobe.reader
+i_carrom_disc_pool	Carrom Pool	com.miniclip.carrom
+i_airtel	Airtel	com.myairtelapp com.airtel.africa.selfcare
+i_geometry_dash	Geometry Dash Lite	com.robtopx.geometryjumplite
+i_hungry_shark	Hungry Shark Evolution	com.fgol.HungrySharkEvolution com.ubisoft.hungrysharkworld
+i_discord	Discord	com.discord
+i_b612	B612 AI Photo&Video Editor	com.linecorp.b612.android
+i_playit	PLAYit-All in One Video Player	com.playit.videoplayer
+i_firefox	Firefox Fast & Private Browser	org.mozilla.firefox
+i_booking	Booking.com	com.booking
+i_bigo_live	Bigo Live	sg.bigo.live
+i_slitherio	slither.io	air.com.hypah.io.slither
+i_sonic_dash	Sonic Dash Run	com.sega.sonicdash
+i_talking_tom_gold_run	Talking Tom Gold Run	com.outfit7.talkingtomgoldrun
+i_dr_driving	Dr. Driving	com.ansangha.drdriving
+i_meesho	Meesho	com.meesho.supply
+i_wpsoffice	WPS Office-PDF, Word, Sheet	cn.wps.moffice_eng
+i_kinemaster	KineMaster	com.nexstreaming.app.kinemasterfree
+i_zombie_tsunami	Zombie Tsunami	net.mobigame.zombietsunami
+i_remini	Remini	com.bigwinepot.nwdn.international
+i_amazon_prime_video	Prime Video	com.amazon.avod.thirdpartyclient
+i_plants_vs_zombies	Plants vs. Zombies	com.ea.game.pvzfree_row
+i_lark_player	Lark Player	com.dywx.larkplayer
+i_opera	Opera	com.opera.browser
+i_faceapp	FaceApp	io.faceapp
+i_fruit_ninja	Fruit Ninja	com.halfbrick.fruitninjafree
+i_where_is_my_train	Where is my Train	com.whereismytrain.android
+i_disney	Disney+	com.disney.disneyplus
+i_temple_run_e46876	Temple Run	com.imangi.templerun
+i_camscanner	CamScanner- scanner, PDF maker	com.intsig.camscanner
+i_beautyplus	BeautyPlus-Selfie Photo Editor	com.commsource.beautyplus
+i_qr	QR & Barcode Scanner	com.gamma.scan
+i_racing_car	Extreme Car Driving Simulator	com.aim.racing com.MadOut.BIG com.ffgames.racingincar2 com.hutchgames.rebelracing
+i_xender	Xender	cn.xender
+i_assassin	Hunter Assassin	com.rubygames.assassin
+i_granny_1	Granny	com.dvloper.granny
+i_tom_friends	My Talking Tom Friends	com.outfit7.mytalkingtomfriends
+i_sharechat	ShareChat Status, Video & Live	in.mohalla.sharechat
+i_starmaker	StarMaker	com.starmakerinteractive.starmaker
+i_jiotv	JioTV	com.jio.jioplay.tv
+i_talking_angela_2	My Talking Angela 2	com.outfit7.mytalkingangela2
+i_paypal	PayPal	com.paypal.android.p2pmobile
+i_8_ball_pool_8ea4a2	Pooking	com.billiards.city.pool.nation.club
+i_kick_the_buddy	Kick the Buddy－Fun Action Game	com.playgendary.kickthebuddy
+i_racing_car_e46876	Race Master 3D	com.easygames.race racearena.io
+i_youtube_kids	YouTube Kids	com.google.android.apps.youtube.kids
+i_tiles_hop	Tiles Hop Music & Ball Game	com.amanotes.beathopper
+i_worm	Worms Zone .io	com.wildspike.wormszone io.supercent.linkedcubic
+i_minecraft	Block Craft 3D：Building Game	com.fungames.blockcraft
+i_alibaba	Alibaba.com	com.alibaba.intl.android.apps.poseidon
+i_google_earth	Google Earth	com.google.earth
+i_stickman_party	Stickman Party 234 MiniGames	com.PlayMax.playergames
+i_talking_tom_938aa9	Talking Tom Cat	com.outfit7.talkingtom
+i_instagram_threads	Threads	com.instagram.barcelona
+i_paper_io_2	Paper.io 2	io.voodoo.paper2
+i_bubble_pop	Bubble Shooter	bubbleshooter.orig com.midasplayer.apps.bubblewitchsaga2 com.bubbleshooter.popbubbles.collectcards
+i_emoji_cat_face	Talking Tom	com.outfit7.herodash
+i_moj	Moj	in.mohalla.video
+i_garawell_bridgerace	Bridge Race	com.Garawell.BridgeRace
+i_subway_princess_runner	Subway Princess Runner	com.rioo.runnersubway
+i_vlc	VLC for Android	org.videolan.vlc
+i_flipboard	Flipboard	flipboard.app
+i_xos_launcher	XOS Launcher -Cool Stylish	com.transsion.XOSLauncher
+i_azurgames_stackball	Stack Ball	com.azurgames.stackball
+i_hios_launcher	HiOS Launcher	com.transsion.hilauncher
+i_samsung_my_galaxy	My Galaxy	com.mygalaxy
+i_translate	Hi Translate	com.zaz.translate at.nk.tools.iTranslate
+i_samsung_global_goals	Samsung Global Goals	com.samsung.sree
+i_hi_browser	Hola-Private&Fast web Browser	com.talpa.hibrowser
+i_xclub	XClub	com.trassion.infinix.xclub
+i_aha_games	AHA Games	net.bat.store
+i_game_center	Moto Gametime	com.motorola.gamemode
+i_notes_87a987	Notepad	com.transsion.notebook com.ztnstudio.notepad
+i_radio	FM Radio	com.motorola.fmplayer com.sec.android.app.fm
+i_tecno_spot	MYTECNO	com.transsion.tecnospot
+i_moto	Moto	com.motorola.moto
+i_feedback_8ea4a2	Moto Feedback	com.motorola.help
+i_storage_saver	Storage Saver	com.samsung.memorysaver
+i_interactive_wallpapers	Moto Interactive Wallpaper	com.motorola.livewallpaper3
+i_efootball	eFootball	jp.konami.pesam
+i_shopee	Shopee Indonesia	com.shopee.id com.shopee.br com.shopee.ph com.shopee.vn com.shopee.th com.shopee.my
+i_grab	Grab	com.grabtaxi.passenger
+i_indriver	inDrive. Rides with fair fares	sinet.startup.inDriver
+i_shadow_fight_2	Shadow Fight 2	com.nekki.shadowfight
+i_call_of_duty	Call of Duty	com.activision.callofduty.shooter
+i_mercado_pago	Mercado Pago	com.mercadopago.wallet
+i_dls	Dream League Soccer 2027	com.firsttouchgames.dls7
+i_zomato	Zomato	com.application.zomato
+i_ytaxi	Yandex Go	ru.yandex.taxi
+i_indeed	Indeed Job Search	com.indeed.android.jobsearch
+i_gov_br	gov.br	br.gov.meugovbr
+i_swiggy	Swiggy	in.swiggy.android
+i_ifood	iFood	br.com.brainweb.ifood
+i_hay_day	Hay Day	com.supercell.hayday
+i_shopsy	Shopsy Shopping App	com.flipkart.shopsy
+i_mytelkomsel	MyTelkomsel	com.telkomsel.telkomselcm
+i_standoff	Standoff 2	com.axlebolt.standoff2
+i_bible	Bible Offline-KJV Holy Bible	com.offline.bible
+i_myim3	myIM3	com.pure.indosat.care
+i_bolt	Bolt	ee.mtakso.client
+i_dana	DANA Indonesia Digital Wallet	id.dana
+i_royal_match	Royal Match	com.dreamgames.royalmatch
+i_blinkit	Blinkit	com.grofers.customerapp
+i_dragoncity	Dragon City	es.socialpoint.DragonCity
+i_coin_master	Coin Master	com.moonactive.coinmaster
+i_brain_test	Brain Test	com.unicostudio.braintest
+i_king_farmheroessaga	Farm Heroes Saga	com.king.farmheroessaga
+i_wildberries	Wildberries	com.wildberries.ru
+i_audiomack	Audiomack	com.audiomack
+i_bible_b6927b	YouVersion Bible App + Audio	com.sirma.mobile.bible.android app.bible.lite.offline
+i_vk	VK	com.vkontakte.android
+i_yahoo_mail	Yahoo Mail	com.yahoo.mobile.client.android.mail
+i_youcutvideoeditor	YouCut	com.camerasideas.trimmer
+i_bb	BB	br.com.bb.android
+i_carteira_digital_de_transito	CNH do Brasil	br.gov.serpro.cnhe
+i_ubereats	Uber Eats	com.ubercab.eats
+i_score_hero	Score! Hero	com.firsttouchgames.story
+i_bajaj_finserv	Bajaj Finance	org.altruist.BajajExperia
+i_trivia_crack	Trivia Crack	com.etermax.preguntados.lite
+i_avg_antivirus	AVG AntiVirus & Security	com.antivirus
+i_walmart	Walmart	com.walmart.android
+i_pubg_mobile_938aa9	BGMI	com.pubg.imobile
+i_soundcloud	SoundCloud	com.soundcloud.android
+i_xrecorder	Screen Recorder	videoeditor.videorecorder.screenrecorder
+i_navi	Navi	com.naviapp
+i_maxim	maxim	com.taxsee.taxsee
+i_tokopedia	Tokopedia	com.tokopedia.tkpd
+i_plants_vs_zombies_2	Plants vs Zombies 2	com.ea.game.pvz2_row
+i_avast_mobile_security	Avast Antivirus & Security	com.avast.android.mobilesecurity
+i_go_launcher_z	GO Launcher -Themes&Wallpapers	com.gau.go.launcherex
+i_top_eleven	Top Eleven Be a Soccer Manager	eu.nordeus.topeleven.android
+i_stumble_guys	Stumble Guys	com.kitkagames.fallbuddies
+i_toca_world	Toca Boca World	com.tocaboca.tocalifeworld
+i_anmp_gloftgghm	Gangstar Vegas	com.gameloft.android.ANMP.GloftGGHM
+i_avatar_world	Avatar World	com.pazugames.avatarworld
+i_gojek	Gojek	com.gojek.app
+i_emoji_fish	Fishdom	com.playrix.fishdomdd.gplay
+i_mahjong	Vita Mahjong	com.vitastudio.mahjong
+i_lien_quan_mobile	Garena Liên Quân Mobile	com.garena.game.kgvn
+i_badoo	Badoo Dating App	com.badoo.mobile
+i_vi	Vi	com.mventus.selfcare.activity
+i_words_of_wonders_crossword	Words of Wonders	com.fugo.wow
+i_photoeditor	Photo Lab Picture Editor & Art	vsin.t16_funny_photo com.xphotokit.app
+i_pk_xd	PK XD	com.movile.playkids.pkxd
+i_uber_driver	Uber	com.ubercab.driver
+i_ozon	OZON	ru.ozon.app.android
+i_yy_hiyo	Hago- Party, Chat & Games	com.yy.hiyo
+i_angry_birds_2	Angry Birds 2	com.rovio.baba
+i_ajio	AJIO Online Shopping App	com.ril.ajio
+i_supercell_boombeach	Boom Beach	com.supercell.boombeach
+i_music_c4b28a	JOOX Music	com.tencent.ibg.joox media.audioplayer.musicplayer com.jrtstudio.music com.muso.musicplayer sound.effect.equalizer.musicplayer
+i_banco_estado	Bradesco	com.bradesco
+i_traffic_racer	Traffic Racer	com.skgames.trafficracer
+i_max	HBO Max	com.wbd.stream
+i_nubank	Nu	com.nu.production
+i_santander	Santander Brasil	com.santander.app
+i_caixa_tem	CAIXA Tem	br.gov.caixa.tem
+i_itiita	Banco Itaú	com.itau
+i_caixa	CAIXA	br.com.gabba.Caixa
+i_wynk_music	Wynk Music	com.bsbportal.music
+i_amazon_alexa	Amazon Alexa	com.amazon.dee.app
+i_myntra	Myntra	com.myntra.android
+i_open_video_editor	Video Editor & Maker VideoShow	com.xvideostudio.videoeditor
+i_minecraft_87a987	Minecraft	com.mojang.minecraftpe com.mmircil.cnb2
+i_brain_out	Brain Out	com.mind.quiz.brain.out
+i_idle_miner	Idle Miner Tycoon	com.fluffyfairygames.idleminertycoon
+i_wechat	WeChat	com.tencent.mm
+i_dfndr_security	dfndr security & antivirus+	com.psafe.msuite
+i_gun	Pixel Gun 3D	com.pixel.gun3d com.pixonic.wwr com.sgs.antiterrorism.counterattack.commandomissiongame beatmaker.edm.musicgames.gunsounds
+i_twitch	Twitch	tv.twitch.android.app
+i_dramabox	DramaBox	com.storymatrix.drama
+i_retrica	Retrica	com.venticake.retrica
+i_sims_freeplay	The Sims FreePlay	com.ea.games.simsfreeplay_row
+i_vn	VN	com.frontrow.vlog
+i_simcity	SimCity BuildIt	com.ea.game.simcitymobile_row
+i_google_family_link	Google Family Link	com.google.android.apps.kids.familylink
+i_apusapps_launcher	APUS System	com.apusapps.launcher
+i_supervpn	SuperVPN	com.jrzheng.supervpnfree
+i_business_suite	Meta Business Suite	com.facebook.pages.app
+i_utorrent	µTorrent- Torrent Downloader	com.utorrent.client
+i_domino	Higgs Games Island	com.neptune.domino
+i_genshin_impact	Genshin Impact	com.miHoYo.GenshinImpact
+i_rapido	Rapido	com.rapido.passenger
+i_nfs_no_limits	Need for Speed No Limits	com.ea.game.nfs14_row
+i_flo	Flo Ovulation & Period Tracker	org.iggymedia.periodtracker
+i_gaana	Gaana	com.gaana
+i_parallel_space	Parallel Space	com.lbe.parallel.intl
+i_bananakong	Banana Kong	com.fdgentertainment.bananakong
+i_inter	Inter Banking & Money Transfer	br.com.intermedium
+i_letter_uppercase_square_z	Zepto	com.zeptoconsumerapp
+i_ebay	eBay online shopping & selling	com.ebay.mobile
+i_emoji_hamburger	Cooking Fever	com.nordcurrent.canteenhd
+i_akinator	Akinator	com.digidust.elokence.akinator.freemium
+i_wattpad	Wattpad	wp.wattpad
+i_igg_castleclash	Castle Clash	com.igg.castleclash
+i_my_mts	Мой МТС	ru.mts.mymts
+i_reddit	Reddit	com.reddit.frontpage
+i_zytoona_wordscrush	كلمات كراش	com.zytoona.wordscrush
+i_mycalendar	Period Calendar Period Tracker	com.popularapp.periodcalendar
+i_kindle	Amazon Kindle	com.amazon.kindle
+i_binance	Binance	com.binance.dev
+i_redbus	redBus Book Bus, Train Tickets	in.redbus.android
+i_roku	Roku Remote (Official)	com.roku.remote
+i_last_day_on_earth_survival	Last Day on Earth	zombie.survival.craft.z
+i_retouche_photo	Photo Editor	photo.editor.photoeditor.photoeditorpro
+i_hill_climb_2	Hill Climb Racing 2	com.fingersoft.hcr2
+i_jetpack_joyride	Jetpack Joyride	com.halfbrick.jetpackjoyride
+i_pocket_fm	Pocket FM	com.radio.pocketfm
+i_dominos	Domino's Pizza	com.Dominos
+i_toon_blast	Toon Blast	net.peakgames.toonblast
+i_camera360	Camera360	vStudio.Android.Camera360
+i_webtoon	WEBTOON	com.naver.linewebtoon
+i_uc_browser_mini	UC Mini-Download Video &Status	com.uc.browser.en
+i_easypaisa	easypaisa	pk.com.telenor.phoenix
+i_smash_hit	Smash Hit	com.mediocre.smashhit
+i_newreading_goodreels	GoodShort	com.newreading.goodreels
+i_crossy_road	Crossy Road	com.yodo1.crossyroad
+i_currency_dollar	Cash App	com.squareup.cash
+i_mortal_kombat	Mortal Kombat	com.wb.goog.mkx
+i_bookmyshow	BookMyShow	com.bt.bms
+i_shadow_fight_3	Shadow Fight 3	com.nekki.shadowfight3
+i_crunchyroll	Crunchyroll	com.crunchyroll.crunchyroid
+i_tank	World of Tanks Blitz	net.wargaming.wot.blitz
+i_coffee	My Cafe	com.melesta.coffeeshop
+i_brainly	Brainly	co.brainly
+i_musicplayer	Music Player & MP3 Player	musicplayer.musicapps.music.mp3player
+i_getcontact	Getcontact	app.source.getcontact
+i_moneyview	Moneyview	com.whizdm.moneyview.loans
+i_1945airforce	1945 Air Force	com.os.airforce
+i_episodes	Episode	com.episodeinteractive.android.catalog
+i_gun_b6927b	Modern Combat 5	com.gameloft.android.ANMP.GloftM5HM com.ta.online.strike.fps
+i_ixigo_trains	ixigo Trains, Bus Ticket Book	com.ixigo.train.ixitrain
+i_prettysimple_criminalcaseandroid	Criminal Case	com.prettysimple.criminalcaseandroid
+i_grokio	Grok	ai.x.grok
+i_agar_io	Agar.io	com.miniclip.agar.io
+i_instabridge	Instabridge	com.instabridge.android
+i_specialforcesgroup2	Special Forces Group 2	com.ForgeGames.SpecialForcesGroup2
+i_android_simsimi	SimSimi	com.ismaker.android.simsimi
+i_h8games_helixjump	Helix Jump	com.h8games.helixjump
+i_daraz	Daraz Online Shopping App	com.daraz.android
+i_dream11	Dream11	com.dream11.fantasy.cricket.football.kabaddi
+i_brave	Brave Private Web Browser, VPN	com.brave.browser
+i_cyberlink_youcammakeup	YouCam Makeup	com.cyberlink.youcammakeup
+i_plagueinc	Plague Inc.	com.miniclip.plagueinc
+i_home_workouts	Home Workout	homeworkout.homeworkouts.noequipment
+i_smule	Smule	com.smule.singandroid
+i_photoroom	Photoroom	com.photoroom.app
+i_material_flashlight	Tiny Flashlight + LED	com.devuni.flashlight
+i_mini_militia	Mini Militia	com.appsomniacs.da2
+i_colornote	ColorNote Notepad Notes	com.socialnmobile.dictapps.notepad.color.note
+i_terabox	TeraBox	com.dubox.drive
+i_happy_color	Happy Color	com.pixel.art.coloring.color.number
+i_gacha_life_2	Gacha Life	air.com.lunime.gachalife
+i_qr_7fb4ca	QR & Barcode Scanner	com.teacapps.barcodescanner
+i_cricket	Cricket League	com.miniclip.cricketleague
+i_mail_7fb4ca	Mail	ru.mail.mailapp
+i_rewards	Google Opinion Rewards	com.google.android.apps.paidtasks
+i_sniper_c4b28a	Pure Sniper	com.miniclip.realsniper
+i_bus_simulator_indonesia	Bus Simulator Indonesia	com.maleo.bussimulatorid
+i_tumblr	Tumblr	com.tumblr
+i_emoji_soccer_ball	Football Strike	com.miniclip.footballstrike com.football.soccer.league com.firsttouchgames.smp eu.inlogic.footballcup2018.gplay
+i_adobe_lightroom	Lightroom Photo Editor & Video	com.adobe.lrmobile
+i_melolo	Melolo	com.worldance.drama
+i_amazon_music	Amazon Music	com.amazon.mp3
+i_collage_maker_gridart	Collage Maker	photoeditor.layout.collagemaker
+i_imobile_pay	iMobile	com.csam.icici.bank.imobile
+i_axisnet	AXISnet Cek & Beli Kuota Data	com.axis.net
+i_doordash	DoorDash	com.dd.doordash
+i_bbva	BBVA México	com.bancomer.mbanking
+i_weathercan	The Weather Channel	com.weather.Weather
+i_yono_sbi	YONO SBI	com.sbi.lotusintouch
+i_signal	Signal Private Messenger	org.thoughtcrime.securesms
+i_six_pack_in_30_days	Six Pack in 30 Days	sixpack.sixpackabs.absworkout
+i_lose_weight_men	Lose Weight App for Men	menloseweight.loseweightappformen.weightlossformen
+i_matchington_mansion	Matchington Mansion	com.matchington.mansion
+i_rappi	Rappi	com.grability.rappi
+i_lyrebirdstudio_montagenscolagem	Photo Editor Collage	com.lyrebirdstudio.montagenscolagem
+i_indian_bikes_driving_3d	Indian Bikes Driving 3D	com.Rohit.IndianBikes
+i_freeplay_runandfight	Join Clash 3D	com.freeplay.runandfight
+i_teen_patti_rummy	Teen Patti Gold	com.teenpatti.hd.gold
+i_ludo_club	Ludo Club	com.moonfrog.ludo.club
+i_ropehero_vicetown	Rope Hero	com.mgc.RopeHero.ViceTown
+i_evernote	Evernote	com.evernote
+i_pizza	Good Pizza, Great Pizza	com.tapblaze.pizzabusiness
+i_letgo	letgo	com.abtnprojects.ambatana
+i_emoji_brain	Brain Test 2	com.unicostudio.braintest2new com.braindom
+i_tv	ShortMax	live.shorttv.apps
+i_pedometer_step_counter	Step Counter	pedometer.steptracker.calorieburner.stepcounter stepcounter.pedometer.stepstracker
+i_whatsapp_downloader	Status Download	com.downlood.sav.whmedia
+i_gangster_crime	Real Gangster Crime	com.gta.real.gangster.crime
+i_nova_launcher	Nova Launcher	com.teslacoilsw.launcher
+i_simulator_two	Vegas Crime Simulator	com.mgc.miami.crime.simulator.two
+i_dude_theft_wars	Dude Theft Wars FPS Open world	com.PoxelStudios.DudeTheftAuto
+i_zalando	Zalando	de.zalando.mobile
+i_nerbrothers_superjump	Lep's World	at.nerbrothers.SuperJump
+i_yalla_yallagames	Yalla Ludo	com.yalla.yallagames
+i_loseweightappforwomen_womenworkoutathome	Lose Weight App for Women	loseweightapp.loseweightappforwomen.womenworkoutathome
+i_bgg_jump	Project Makeover	com.bgg.jump
+i_launcher	HiPhone Launcher OS Phone	com.launcher.ios11.iphonex
+i_ner_lepsworld2	Lep's World 2	at.ner.lepsWorld2
+i_ps_app	PlayStation App	com.scee.psxandroid
+i_teamviewer	TeamViewer Remote Control	com.teamviewer.teamviewer.market.mobile
+i_spider_fighter_3	Spider Fighter 3	com.starplay.spider.fighter.openworld
+i_red_ball_4	Red Ball 4	com.FDGEntertainment.redball4.gp
+i_joom	Joom. Shopping for every day	com.joom
+i_bitmoji	Bitmoji	com.bitstrips.imoji
+i_vector	Vector	com.nekki.vector
+i_deezer	Deezer	deezer.android.app
+i_mobikwik	MobiKwik	com.mobikwik_new
+i_emoji_soccer_ball_8ba4b0	Soccer Superstar	com.soccer.score.star com.miniclip.soccerstars com.turner.tooncup
+i_chess	Chess	com.chess
+i_foodpanda	foodpanda	com.global.foodpanda.android
+i_ola	Ola	com.olacabs.customer
+i_gcash	GCash	com.globe.gcash.android
+i_umang	UMANG	in.gov.umang.negd.g2c
+i_emoji_credit_card	Akulaku	io.silvrr.installment
+i_pure_tuber	Pure Tuber	free.tube.premium.advanced.tuber
+i_emoji_busts_in_silhouette	Avakin Life	com.lockwoodpublishing.avakinlife
+i_g_helmet	World War Heroes	com.gamedevltd.wwh
+i_cricket_a292a3	World Cricket Championship 2	com.nextwave.wcc2 com.app.cricketapp
+i_minecraft_b6927b	Minecraft Trial	com.mojang.minecrafttrialpe
+i_emoji_hamster	Pet Rescue Saga	com.king.petrescuesaga
+i_parchisi_star_online	Parchisi STAR Online	com.superking.parchisi.star
+i_mobizen	Mobizen Screen Recorder	com.rsupport.mvagent
+i_fgts	FGTS	br.gov.caixa.fgts.trabalhador
+i_camera	Candy Camera AI	com.joeware.android.gpulumera
+i_talking_tom_2_c4b28a	Talking Tom Cat 2	com.outfit7.talkingtom2free
+i_car_parking	Car Parking Multiplayer	com.olzhas.carparking.multyplayer com.steelcloudstudio.luxury.prado.car.parking.challenge
+i_emoji_hamburger_8ba4b0	Cooking Madness	com.biglime.cookingmadness
+i_pandora	Pandora	com.pandora.android
+i_kakaotalk	KakaoTalk	com.kakao.talk
+i_stick_war_legacy	Stick War	com.maxgames.stickwarlegacy
+i_monopoly	MONOPOLY GO!	com.scopely.monopolygo
+i_marvel_contest_of_champions	Marvel Contest of Champions	com.kabam.marvelbattle
+i_sweatcoin	Sweatcoin・Walking Step Counter	in.sweatco.app
+i_g_zhand	Dead Trigger 2 FPS Zombie Game	com.madfingergames.deadtrigger2
+i_wifi_master	WiFi Master	com.halo.wifikey.wifilocating
+i_cricbuzz	Cricbuzz	com.cricbuzz.android
+i_g_blocks	Toy Blast	net.peakgames.amy
+i_olx	OLX	com.olx.southasia com.app.tokobagus.betterb
+i_sakura_schoolsimulator	SAKURA School Simulator	jp.garud.ssimulator
+i_zepeto	ZEPETO	me.zepeto.main
+i_zee5	ZEE5	com.graymatrix.did
+i_99	99	com.taxis99
+i_sudoku	Sudoku	easy.sudoku.puzzle.solver.free
+i_ccleaner	CCleaner	com.piriform.ccleaner
+i_photomath	Photomath	com.microblink.photomath
+i_video_maker	Video Maker	videoeditor.videomaker.videoeditorforyoutube
+i_bb_racing	Beach Buggy Racing	com.vectorunit.purple.googleplay
+i_nykaaman	Nykaa	com.fsn.nykaa
+i_wetteronline	Weather & Radar Forecast	de.wetteronline.wetterapp
+i_mountain_bike_xtreme	Bike Race	com.topfreegames.bikeracefreeworld
+i_adobe_scan	Adobe Scan	com.adobe.scan.android
+i_wifi_map	WiFi Map	io.wifimap.wifimap
+i_letter_uppercase_square_y	Yandex Browser with Alice AI	com.yandex.browser
+i_ibispaint_x	ibis Paint X	jp.ne.ibis.ibispaintx.app
+i_pizza_ready	Pizza Ready!	io.supercent.pizzaidle
+i_dragonml	Dragon Mania Legends	com.gameloft.android.ANMP.GloftDOHM
+i_doc_scanner	Document Scanner	com.cv.docscanner
+i_bus	Bus Simulator	com.zuuks.bus.simulator.ultimate
+i_circle	Meta AI	com.facebook.stella
+i_tapscanner	PDF Scanner app	pdf.tap.scanner
+i_g_fist	MARVEL Future Fight	com.netmarble.mherosgb
+i_myfitnesspal	MyFitnessPal	com.myfitnesspal.android
+i_minecraft_steve	Blockman Go	com.sandboxol.blockymods
+i_emoji_crown	Royal Kingdom	com.dreamgames.royalkingdom
+i_irctc_rail_connect	IRCTC Rail Connect	cris.org.in.prs.ima
+i_microsoft_authenticator	Microsoft Authenticator	com.azure.authenticator
+i_tank_alt	Tank Stars	com.playgendary.tanks
+i_asphalt_9	Asphalt Legends	com.gameloft.android.ANMP.GloftA9HM
+i_emoji_cat_face_a292a3	CATS	com.zeptolab.cats.google com.tutotoons.app.fluvsies.free
+i_tunein_radio	TuneIn Radio	tunein.player
+i_jumia	JUMIA Online Shopping	com.jumia.android
+i_ok	OK	ru.ok.android
+i_g_voxel	Doomsday	com.igg.android.doomsdaylastsurvivors
+i_bigbasket	bigbasket	com.bigbasket.mobileapp
+i_yanavi	Yandex Navigator	ru.yandex.yandexnavi
+i_video_downloader	Video Downloader	video.downloader.videodownloader free.video.downloader.freevideodownloader2021.video.saver.videosaverlite free.video.downloader.statussaver
+i_jazzcash	JazzCash	com.techlogix.mobilinkcustomer
+i_dailyhunt	Dailyhunt	com.eterno
+i_mifit	Zepp Life	com.xiaomi.hm.health
+i_g_sms	GO SMS Pro	com.jb.gosms
+i_picpay	Banco PicPay	com.picpay
+i_public_services	Госуслуги	ru.rostel
+i_mahjong_938aa9	Mahjong Blast	com.nebula.mahjongtile
+i_bubble_pop_7fb4ca	Bubble Witch 3 Saga	com.king.bubblewitch3 com.soulcompany.bubbleshooter.relaxing
+i_guitartuna	GuitarTuna	com.ovelin.guitartuna
+i_cut_the_rope	Cut the Rope	com.zeptolab.ctr.ads
+i_flashscore	Flashscore	eu.livesport.FlashScore_com
+i_gun_938aa9	Swamp Attack	com.outfit7.movingeye.swampattack
+i_tubi	Tubi	com.tubitv
+i_emoji_airplane_departure	Flight Pilot	com.fungames.flightpilot
+i_blabla	BlaBlaCar	com.comuto
+i_g_runner	Fun Race 3D	com.slippy.linerusher
+i_g_voxel_c5c9c5	Mini World	com.playmini.miniworld
+i_pixel_art	Pixel Art	com.europosit.pixelcoloring
+i_emoji_soccer_ball_938aa9	Head Ball 2	com.masomo.headball2 com.touchtao.soccerkinggoogle
+i_uno	UNO!	com.matteljv.uno
+i_adobe_photoshop	Photoshop Express Photo Editor	com.adobe.psmobile
+i_jiomart	JioMart Online Shopping App	com.jpl.jiomart
+i_groww	Groww Stocks, Mutual Fund, IPO	com.nextbillion.groww
+i_zalo	Zalo	com.zing.zalo
+i_sniper_938aa9	Cover Fire	com.generagames.resistance com.gameloft.android.ANMP.GloftFWHM
+i_accuweather	AccuWeather	com.accuweather.android
+i_truck	Truck Simulator	com.zuuks.truck.simulator.ultimate
+i_snapdeal	Snapdeal Trendy Budget Fashion	com.snapdeal.main
+i_life	Life360	com.life360.android.safetymapd
+i_sudoku_c4b28a	Sudoku.com	com.easybrain.sudoku.android
+i_bible_c4b28a	King James Bible	kjv.bible.kingjamesbible
+i_meu_tim	MEU TIM	br.com.timbrasil.meutim
+i_alienshooter	Galaxy Attack	com.alien.shooter.galaxy.attack
+i_keyboard	Emoji keyboard	com.emoji.coolkeyboard
+i_tomb_of_the_mask	Tomb of the Mask	com.playgendary.tom
+i_zombie_catchers	Zombie Catchers	fi.twomenandadog.zombiecatchers
+i_vinted	Vinted	fr.vinted
+i_hide_online	Hide Online	com.hitrock.hideonline
+i_critical_ops	Critical Ops	com.criticalforceentertainment.criticalops
+i_mygp	MyGP	com.portonics.mygp
+i_emoji_artist_palette	Toonapp	com.lyrebirdstudio.cartoon
+i_pdf_viewer	Image to PDF	imagetopdf.pdfconverter.jpgtopdf.pdfeditor
+i_cici	Dola	com.larus.wolf
+i_shield	VPN	com.free.vpn.super.hotspot.open com.speedy.vpn com.northghost.touchvpn
+i_keyboard_b6927b	GO Keyboard Lite	com.jb.gokeyboard com.flashkeyboard.leds
+i_secure_vpn	Secure VPN－Safer Internet	com.fast.free.unblock.secure.vpn
+i_drag_racing	Drag Racing	com.creativemobile.DragRacing
+i_vivo	Vivo	br.com.vivo
+i_jigsaw	Jigsaw Puzzles	com.easybrain.jigsaw.puzzles
+i_kik	Kik	kik.android
+i_trendyol	Trendyol	trendyol.com
+i_g_tiles	Tile Explorer	com.oakever.tiletrip com.gamovation.tileclub
+i_youtube_studio	YouTube Studio	com.google.android.apps.youtube.creator
+i_stickerly	Sticker.ly	com.snowcorp.stickerly.android
+i_gun_8ea4a2	Dead Target	com.vng.g6.a.zombie com.time.trigger com.playgendary.hitmasters com.junesoftware.maskgun com.ta.strike.ops com.sgs.sniper.agent.agenthunt.shootergame.snipergame.gun.game
+i_tennis	Tennis Clash	com.tfgco.games.sports.free.tennis.clash
+i_stickermaker	Sticker maker	com.marsvard.stickermakerforwhatsapp
+i_xbox	XBOX	com.microsoft.xboxone.smartglass
+i_camera_c4b28a	Cymera	com.cyworld.camera
+i_emoji_camera_with_flash	Sweet Selfie	com.cam001.selfie
+i_arrows	Arrows	com.ecffri.arrows
+i_olx_c4b28a	OLX	com.schibsted.bomnegocio.androidApp
+i_makemytrip	MakeMyTrip	com.makemytrip
+i_agoda	Agoda	com.agoda.mobile.consumer
+i_emoji_helicopter	GUNSHIP BATTLE	com.theonegames.gunshipbattle
+i_wallpapers_c4b28a	OGQ Backgrounds (Wallpapers)	com.ogqcorp.bgh
+i_emoji_clapper_board	NetShort	com.netshort.abroad
+i_gauthmath	Gauth	com.education.android.h.intelligence
+i_brimo	BRImo	id.co.bri.brimo
+i_payback_2	Payback 2	net.apex_designs.payback2
+i_2gis	2GIS	ru.dublgis.dgismobile
+i_perplexity	Perplexity	ai.perplexity.app.android
+i_cut_the_rope_2	Cut the Rope 2	com.zeptolab.ctr2.f2p.google
+i_minecraft_creeper	School Party Craft	com.candyroom.clubcraft
+i_nova	AI Chatbot	com.scaleup.chatai
+i_shield_8ea4a2	Snap Master VPN	free.vpn.unblock.proxy.vpnmaster free.vpn.unblock.proxy.vpn.master.pro com.free.turbo.unlimited.touch.vpn
+i_glovo_couriers	Glovo	com.glovo
+i_emoji_couch_and_lamp	My Home	com.spacegame.homedesign
+i_gopay	GoPay	com.gojek.gopay
+i_frag	FRAG Pro Shooter	com.ohbibi.fps
+i_mario_kart_tour	Mario Kart Tour	com.nintendo.zaka
+i_assistive_touch	Assistive Touch for Android	com.easytouch.assistivetouch
+i_meta_edits	Edits	com.instagram.basel
+i_g_slot	Slotomania Slots Casino Games	air.com.playtika.slotomania
+i_chess_938aa9	Chess	com.jetstartgames.chess
+i_water_2	Where's My Water? 2	com.disney.wheresmywater2_goo
+i_g_rifle	Modern Strike Online	com.gamedevltd.modernstrike
+i_domino_938aa9	Dominoes	com.LoopGames.Domino
+i_ngl	NGL	com.nglreactnative
+i_emoji_school	Scary Teacher 3D	com.zakg.scaryteacher.hellgame
+i_freereels	FreeReels	com.freereels.app
+i_happn	happn	com.ftw_and_co.happn
+i_classroom	Google Classroom	com.google.android.apps.classroom
+i_emoji_cat	Talking Angela	com.outfit7.talkingangelafree
+i_car_parking_938aa9	Car Simulator 2	com.oppanagames.car.simulator
+i_racing_car_87a987	Drift Max Pro Car Racing Game	com.tiramisu.driftmax2 com.fundrivegames.mega.ramp.ultimate.cars.stunts.impossibletracks car.line.race
+i_music_b6927b	Muzio I Music Player & MP3 App	com.shaiban.audioplayer.mplayer com.bestringtonesapps.freeringtonesforandroid com.search.music.mp3.musicplayer
+i_supreme_duelist_stickman	Supreme Duelist	com.Neurononfire.SupremeDuelist
+i_last_war	Last War	com.fun.lastwar.gp
+i_mediaplayer_7fb4ca	All Video Downloader & Player	videoplayer.videodownloader.downloader
+i_youcam_perfect	YouCam Perfect	com.cyberlink.youperfect
+i_lock	AppLock Pro	com.ibragunduz.applockpro applock.lockapps.fingerprint.password.locker
+i_screen_recorder	Screen Recorder	com.hecorat.screenrecorder.free
+i_reelshort	ReelShort	com.newleaf.app.android.victor
+i_oyo	OYO	com.oyo.consumer
+i_dan_the_man	Dan the Man	com.halfbrick.dantheman
+i_yandex_start	Yandex Start	ru.yandex.searchplugin
+i_earn_to_die_2	Earn to Die 2	com.notdoppler.earntodie2
+i_sony_liv	Sony LIV	com.sonyliv
+i_airbnb	Airbnb	com.airbnb.android
+i_norton_360	Norton360 Antivirus & Security	com.symantec.mobilesecurity
+i_avg_cleaner	AVG Cleaner	com.avg.cleaner
+i_g_mp3	Palco MP3	com.studiosol.palcomp3
+i_quizzland	QuizzLand. Quiz & Trivia game	com.xmonetize.quizzland
+i_emoji_fish_c4b28a	Fishing Clash	com.tensquaregames.letsfish2
+i_azar	Azar	com.azarlive.android
+i_racing_car_8ea4a2	CarX Highway Racing	com.CarXTech.highWay com.refuelgames.rally
+i_angel_one	Angel One	com.msf.angelmobile
+i_mp3_video_converter	MP3 Video Converter	com.springwalk.mediaconverter
+i_emoji_artist_palette_c4b28a	Art Puzzle	com.easybrain.art.puzzle
+i_bhim	BHIM Bharat's Own Payments App	in.org.npci.upiapp
+i_g_shooter	Space shooter	com.game.space.shooter2
+i_mediaplayer_938aa9	Video Player All Format	video.player.videoplayer
+i_kreditbee	KreditBee	com.kreditbee.android
+i_muslim_pro	Muslim Pro	com.bitsmedia.android.muslimpro
+i_jurassic_world	Jurassic World	com.ludia.jurassicworld
+i_geometry_dash_meltdown	Geometry Dash Meltdown	com.robtopx.geometrydashmeltdown
+i_racing_car_938aa9	Street Racing 3D	com.combineinc.streetracing.driftthreeD com.dino.race.master tr.com.tiramisu.driftmax
+i_emoji_dog_face	Talking Ben the Dog	com.outfit7.talkingben
+i_snapseed	Snapseed	com.niksoftware.snapseed
+i_my_perfect_hotel	My Perfect Hotel	com.master.hotelmaster
+i_thunder_vpn	Thunder VPN	com.fast.free.unblock.thunder.vpn
+i_launcher_ios_17	Launcher OS	com.babydola.launcherios
+i_pokemon_unite	Pokémon UNITE	jp.pokemon.pokemonunite
+i_photoeditor_7fb4ca	ToonMe photo cartoon maker	com.vicman.toonmeapp
+i_callapp_contacts	CallApp	com.callapp.contacts
+i_tank_e46876	War Machines	com.fungames.battletanksbeta
+i_yamaps	Yandex Maps and Navigator	ru.yandex.yandexmaps
+i_ticktock_video_wallpaper	TickTock-TikTok Live Wallpaper	com.zhiliao.musically.livewallpaper com.ss.android.ugc.tiktok.livewallpaper
+i_g_sword	Hero Wars	com.nexters.herowars
+i_g_hook	Fishing Hook	com.mobirix.fishinghook
+i_lidl_plus	Lidl Plus	com.lidl.eci.lidlplus
+i_byjus_the_learning_app	BYJU'S	com.byjus.thelearningapp
+i_yamusic	Yandex Music, Books & Podcasts	ru.yandex.music
+i_reface	Reface	video.reface.app
+i_digital_work_wallet	Carteira de Trabalho Digital	br.gov.dataprev.carteiradigital
+i_piccollage	PicCollage	com.cardinalblue.piccollage.google
+i_honor_of_kings	Honor of Kings	com.levelinfinite.sgameGlobal
+i_ppsspp	PPSSPP	org.ppsspp.ppsspp
+i_block_puzzle	Block Puzzle Jewel	com.differencetenderwhite.skirt
+i_g_jelly	Candy Crush Jelly Saga	com.king.candycrushjellysaga
+i_solitaire	Solitaire	com.mobilityware.solitaire solitaire.patience.card.games.klondike.free com.tripledot.solitaire
+i_emoji_cat_face_8ba4b0	Talking Ginger	com.outfit7.talkinggingerfree
+i_mcdonalds	McDonald’s	com.mcdo.mcdonalds com.mcdonalds.mobileapp com.mcdonalds.app
+i_audible	Audible	com.audible.application
+i_soul_knight	Soul Knight	com.ChillyRoom.DungeonShooter
+i_g_zodiac	Astrotalk	com.astrotalk
+i_solar_smash	Solar Smash	com.paradyme.solarsmash
+i_car_parking_8ea4a2	Parking Jam 3D	com.lszenlamzr.parkingjam
+i_basketball	Basketball Stars	com.miniclip.basketballstars
+i_microsoft_bing	Microsoft Bing Search	com.microsoft.bing
+i_g_arrows	Arrow Puzzle	com.easybrain.arrow.puzzle.game
+i_g_robber	Robbery Bob	com.chillingo.robberybobfree.android.row
+i_groovepad	Groovepad	com.easybrain.make.music
+i_confirmtkt	ConfirmTkt	com.confirmtkt.lite
+i_emoji_cooking	Toca Boca Jr	com.tocaboca.tocakitchen2
+i_dumb_ways_2	Dumb Ways to Die 2	air.au.com.metro.DumbWaysToDie2
+i_shield_b6927b	VPN Proxy Speed	com.supervpn.vpn.free.proxy app.jumpjumpvpn.jumpjumpvpn com.freevpnintouch
+i_powerdirector	PowerDirector	com.cyberlink.powerdirector.DRA140225_01
+i_groupon	Groupon	com.groupon
+i_bkash	bKash	com.bKash.customerapp
+i_cubesolver	Cube Solver	com.jeffprod.cubesolver com.aseemsalim.puzzlesolver.rcs
+i_magalu	Magalu	com.luizalabs.mlapp
+i_emoji_snowflake	Disney Frozen Free Fall Games	com.disney.frozensaga_goo
+i_zooba	Zooba	com.wildlife.games.battle.royale.free.zooba
+i_glow_hockey	Glow Hockey	com.natenai.glowhockey
+i_g_racecar	Fast Racing 3D	com.julian.fastracing
+i_textnow	TextNow	com.enflick.android.TextNow
+i_recorder	Screen Recorder Video Recorder	screenrecorder.recorder.editor
+i_djay	edjing Mix	com.edjing.edjingdjturntable
+i_globopay	Globoplay	com.globo.globotv
+i_real_drum	Real Drum electronic drums set	br.com.rodrigokolb.realdrum
+i_didi	DiDi Rider	com.didiglobal.passenger
+i_emoji_articulated_lorry	Vehicle Masters	com.pd.vehiclemasters
+i_super_mario_run	Super Mario Run	com.nintendo.zara
+i_aarogya_setu	AarogyaSetu 2.0	nic.goi.aarogyasetu
+i_bumble	Bumble Dating App	com.bumble.app
+i_microsoft_edge	Microsoft Edge	com.microsoft.emmx
+i_hulu	Hulu	com.hulu.plus
+i_meetme	MeetMe	com.myyearbook.m
+i_shield_a292a3	VPN Hotspot Shield	hotspotshield.android.vpn com.mate.vpn cc.coolline.client.pro
+i_myzong	My Zong	com.zong.customercare
+i_ludo_club_b6927b	Ludo STAR	com.superking.ludo.star
+i_mega	MEGA	mega.privacy.android.app
+i_drive_ahead	Drive Ahead!	com.dodreams.driveahead
+i_crowdcity	Crowd City	io.voodoo.crowdcity
+i_the_walking_zombie_2	The Walking Zombie 2	com.aldagames.zombieshooter
+i_imo_beta	imo beta -video calls and chat	com.imo.android.imoimbeta
+i_whiteout_survival	Whiteout Survival	com.gof.global
+i_airbrush	Airbrush	com.magicv.airbrush
+i_mediaplayer_8ea4a2	Music Player & MP3	musicplayer.playmusic.audioplayer
+i_gun_7fb4ca	Modern Ops	com.edkongames.mobs com.gnarlygamestudio.agenthunt
+i_crosswords	CodyCross	com.fanatee.cody
+i_proton_vpn	Proton VPN	ch.protonvpn.android
+i_sortpuz	SortPuz	sortpuz.water.sort.puzzle.game
+i_skyscanner	Skyscanner Flights Hotels Cars	net.skyscanner.android.main
+i_music_a292a3	Music Player	com.musicplayer.player.mp3player.white com.musicplayer.playermusic com.music.player.mp3player.white hr.palamida media.music.mp3player.musicplayer com.tohsoft.music.mp3.mp3player
+i_flowfree	Flow Free	com.bigduckgames.flow
+i_rider	Rider	com.ketchapp.rider
+i_lg_thinq	LG ThinQ	com.lgeha.nuts
+i_g_fighter	Anger of stick 5	jpark.AOS5
+i_g_rollball	Roll the Ball	com.bitmango.rolltheballunrollme
+i_emoji_dog	My Talking Hank	com.outfit7.mytalkinghank
+i_facemoji_keyboard	Facemoji AI Emoji Keyboard	com.simejikeyboard
+i_iqiyi	iQIYI	com.iqiyi.i18n
+i_officesuite	MobiOffice	com.mobisystems.office
+i_meitu	Meitu	com.mt.mtxx.mtxx
+i_checkers	Checkers Online	pl.lukok.draughts
+i_kuku_fm	Kuku FM	com.vlv.aravali
+i_shield_938aa9	Free VPN	con.hotspot.vpn.free.master com.ironmeta.security.turbo.proxy.vpntomato.pro com.vpn.free.hotspot.secure.vpnify free.vpn.proxy.secure com.jrzheng.supervpnpayment com.free.unblock.melon.vpn
+i_g_beat	Beat.ly	vinkle.video.editor
+i_g_sandballs	Sand Balls	com.water.balls
+i_chat	MiChat	com.michatapp.im
+i_speedtest	Speedtest by Ookla	org.zwanoo.android.speedtest
+i_line_camera	LINE Camera	jp.naver.linecamera.android
+i_ettulo	e-Título	br.jus.tse.eleitoral.etitulo
+i_recorder_e46876	Voice changer with effects	com.baviux.voicechanger com.google.android.apps.recorder
+i_g_slide	Aquapark.io	com.cassette.aquapark
+i_tripadvisor	Tripadvisor	com.tripadvisor.tripadvisor
+i_g_city	Megapolis	com.socialquantum.acityint
+i_g_coins	Coin Dozer	com.leftover.CoinDozer
+i_vivacut	AI Video Editor	com.videoeditorpro.android
+i_snow_camera	SNOW	com.campmobile.snow
+i_ai	UpFoto	ai.photo.enhancer.photoclear
+i_zarchiver	ZArchiver	ru.zdevs.zarchiver
+i_melon_playground	Melon Sandbox	com.studio27.MelonPlayground
+i_rise_up	Rise Up	com.riseup.game
+i_g_bazooka	Bazooka Boy	com.Lightneer.BazookaBoy
+i_recorder_8ea4a2	Voice Recorder Pro	com.splendapps.voicerec
+i_wordscapes	Wordscapes	com.peoplefun.wordcross
+i_collage	Photo Collage Maker & Editor	com.lyrebirdstudio.collage
+i_g_runner_87a987	Run Race 3D	com.mgc.runnergame
+i_emoji_unicorn	My Little Pony	com.gameloft.android.ANMP.GloftPOHM
+i_2_3_4_player_games	2 3 4 Player Mini Games	com.ction.playergames
+i_mountain_bike_xtreme_e46876	Riding Extreme 3D	com.ducky.bikehill3d com.tbegames.and.best_moto_race com.mobadu.BlockyMotoRacing
+i_g_fedora	Mafia City	com.yottagames.mafiawar
+i_seekho	Seekho	com.seekho.android
+i_nordvpn	NordVPN	com.nordvpn.android
+i_1111	1.1.1.1 + WARP	com.cloudflare.onedotonedotonedotone
+i_emoji_lock_closed	Photo Lock App	vault.gallery.lock
+i_emoji_basket	Klondike Adventures	com.vizorapps.klondike
+i_emoji_bomb	Bomber Friends	com.hyperkani.bomberfriends
+i_magic_widgets	Themepack	com.iconchanger.widget.theme.shortcut
+i_camera_pro	Filmigo	com.funcamerastudio.videomaker com.jeyluta.timestampcamerafree photo.filter.selfie.beauty.camera
+i_g_pin	Pull the Pin	com.maroieqrwlk.unpin
+i_royalsortballpuzzle	Water Sort Puzzle	com.gma.water.sort.puzzle ball.sort.puzzle.color.sorting.bubble.games
+i_fitbit	Google Health (Fitbit)	com.fitbit.FitbitMobile
+i_piano	Piano	com.gismart.realpianofree
+i_angry_birds	Angry Birds Friends	com.rovio.angrybirdsfriends com.rovio.angrybirdstransformers
+i_fonts	Fonts Keyboard	com.fontskeyboard.fonts
+i_vsco	VSCO	com.vsco.cam
+i_weplay	WePlay(ويبلاي)	com.wejoy.weplay.ar
+i_hole_io	Hole.io	io.voodoo.holeio
+i_bip	BiP	com.turkcell.bip
+i_golf_battle	Golf Battle	games.onebutton.golfbattle
+i_g_ring	Wrestling Revolution 3D	air.WR3DFree
+i_blockudoku	Blockudoku	com.easybrain.block.puzzle.games
+i_word_search	Word Search Explorer	in.playsimple.wordsearch com.playvalve.wsjourney
+i_geometry_dash_world	Geometry Dash World	com.robtopx.geometrydashworld
+i_my_verizon	My Verizon	com.vzw.hss.myverizon
+i_emoji_crown_e46876	Build A Queen	com.Polystation.BuildABabe
+i_wallcraft	Wallpaper 4K HD	com.wallpaperscraft.wallpaper
+i_dictionary	U Dictionary Translator	com.youdao.hindict
+i_wafer_vault	Vault	com.netqin.ps
+i_snake_io	Snake.io	com.amelosinteractive.snake
+i_litmatch	Litmatch—Make new friends	com.litatom.app
+i_alight_motion	Alight Motion	com.alightcreative.motion
+i_pdf_file	PDF Reader	pdf.pdfreader.viewer.editor.free
+i_granny_2	Granny	com.dvloper.grannychaptertwo
+i_incollage_collage_maker	Photo Editor	photocollage.photoeditor.collagemaker
+i_unacademy	Unacademy	com.unacademyapp
+i_g_scale	Lose Weight	loseweight.weightloss.workout.fitness
+i_g_wheel	Racing in Car	com.ffgames.racingincar
+i_zapya_go	Zapya	com.dewmobile.kuaiya.play
+i_clevcalc	ClevCalc	com.dencreak.dlcalculator
+i_emoji_cat_face_b6927b	Cat Escape	gg.sunday.catescape com.NewFolderGames.IAmCat
+i_eyecon	Eyecon Caller ID & Spam Block	com.eyecon.global
+i_airtel_xstream	Airtel Xstream Play	tv.accedo.airtel.wynk
+i_cake	Cake	me.mycake
+i_strava	Strava	com.strava
+i_espn	ESPN	com.espn.score_center
+i_emoji_wolf	WildCraft	com.turborocketgames.wildcraft
+i_botim	botim	im.thebot.messenger
+i_emoji_dress	Fashion Show	com.gofiveglobal.fashion.dress.up
+i_emoji_newspaper	Talking Tom & Ben News	com.outfit7.talkingnewsfree
+i_bad_piggies	Bad Piggies	com.rovio.BadPiggies
+i_pixlr	Pixlr AI Photo & Video Editor	com.pixlr.express
+i_tv_8ea4a2	Kuku TV	com.vlv.aravali.reels in.mohalla.quicktv
+i_g_pixels	No.Pix Color by Number & Pixel	com.no.color
+i_chess_8ba4b0	Chess	com.gamovation.chessclubpilot
+i_zing_mp3	Zing MP3	com.zing.mp3
+i_g_raft	Raft Survival	ocean.nomad.survival.simulator
+i_g_doll	Barbie Dreamhouse Adventures	com.budgestudios.googleplay.BarbieDreamhouse
+i_psiphon	Psiphon VPN	com.psiphon3
+i_knife_hit	Knife Hit	com.ketchapp.knifehit
+i_super_sus	Super Sus	com.je.supersus
+i_filmorago	Filmora	com.wondershare.filmorago
+i_public_india	Public	com.cardfeed.video_public
+i_emoji_feather	Crafto	com.crafto.android
+i_super_bear_adventure	Super Bear Adventure	com.Earthkwak.Platformer
+i_glitch_video_effect	Video Editor, Maker -VideoCook	glitchvideoeditor.videoeffects.glitchvideoeffect
+i_sofascore	Sofascore	com.sofascore.results
+i_emoji_mouth	Kiss Kiss	com.topface.kisskiss
+i_minecraft_sword	Bed Wars	com.sandboxol.indiegame.bedwar
+i_viki	Viki	com.viki.android
+i_emoji_chair	Decor Life	com.decor.life
+i_samsungpaymini	Samsung Wallet (Samsung Pay)	com.samsung.android.spay com.samsung.android.samsungpay.gear
+i_gun_a292a3	Critical Strike CS	com.critical.strike2 com.Nobodyshot.kuboom com.kayac.rungun
+i_g_bowling	3D Bowling	com.threed.bowling
+i_bubble_pop_8ba4b0	Bubble Shooter	game.bubble.shooter.dragon.pop
+i_emoji_cat_face_7fb4ca	Bubbu	com.bubadu.bubbu
+i_emoji_hammer	House Designer	com.kgs.housedesigner
+i_cricket_7fb4ca	My11Circle Cricket App	com.games24x7.my11circle.fantasycricket
+i_seekee	Seekee	com.enzo.paulo
+i_emoji_axe	Idle Lumber Empire	com.lumber.inc
+i_project_bloodstrike	Blood Strike x Tokyo Ghoul	com.netease.newspike
+i_emoji_boxing_glove	Kick the Buddy	com.playgendary.ktbremaster
+i_lock_8ea4a2	AppLock	com.alpha.applock
+i_truck_b6927b	Truck Simulator	com.zuuks.truck.simulator.euro
+i_emoji_banana	Benji Bananas	com.fingersoft.benjibananas
+i_g_skate	Skater Boy	com.game.SkaterBoy
+i_g_motorbike	Real Bike Racing	com.wordsmobile.RealBikeRacing
+i_mobile_security	Kiren by F-Secure	com.lookout
+i_video_downloader_7fb4ca	All Video Downloader	all.video.downloader.allvideodownloader
+i_sonic_forces	Sonic Forces	com.sega.sprint
+i_steam	Steam	com.valvesoftware.android.steam.community
+i_nike	Nike	com.nike.omega
+i_emoji_multiple_musical_notes	WeSing	com.tencent.wesing
+i_g_play	Moj Lite	com.next.innovation.takatak
+i_emoji_face_blush	Sweet Face	com.ufotosoft.justshot
+i_g_ladybug	Miraculous Ladybug & Cat Noir	com.crazylabs.lady.bug
+i_mobile_jkn	Mobile JKN	app.bpjs.mobile
+i_mountain_bike_xtreme_8ea4a2	Bike Racing 3D	com.wordmobiles.bikeRacing com.mehdirabiee.XtremeMotorbikes com.turborilla.bike.racing.madskillsmotocross3
+i_g_fold	Paper Fold	com.game.foldpuzzle
+i_emoji_handbag	Super Stylist Fashion Makeover	com.cocoplay.fashion.style
+i_americanas	Americanas	com.b2w.americanas
+i_g_tubes	Ball Sort Puzzle	com.GMA.Ball.Sort.Puzzle
+i_dr_web_light	Anti-virus Dr.Web Light	com.drweb
+i_viu	Viu	com.vuclip.viu
+i_hm	H&M	com.hm.goe
+i_dpm	Drum Pad Machine	com.agminstruments.drumpadmachine
+i_g_tiles_87a987	Tiledom	games.spearmint.triplecrush
+i_g_hair	Hair Challenge	com.Upperpik.HairChallenge
+i_emoji_athletic_shoe	Turbo Stars	com.turbo.stars
+i_g_minecart	Rail Rush	com.miniclip.railrush
+i_perfect_piano	Perfect Piano	com.gamestar.perfectpiano
+i_last_war_8ea4a2	Mob Control	com.vincentb.MobControl
+i_mivi	Mivi	com.picslab.neon.editor
+i_word_search_8ba4b0	Word Search Quest	com.blackout.word com.melimots.WordSearch com.jdpapps.wordsearch
+i_material_flashlight_e46876	Flashlight	com.splendapps.torch
+i_g_robber_7fb4ca	Robbery Bob 2	com.chillingo.robberybob2.android.gplay
+i_lumii_photo_editor	AI Photo Editor	photo.editor.photoeditor.filtersforpictures
+i_radio_7fb4ca	Radio FM	com.radio.fmradio
+i_opera_mini_beta	Opera Mini browser beta	com.opera.mini.native.beta
+i_olymp_trade	Olymptrade	com.ticno.olymptrade
+i_boomplay	Boomplay	com.afmobi.boomplayer
+i_tractor	Farming Simulator 14	com.giantssoftware.fs14 com.loltap.farmland
+i_g_glass	Happy Glass	com.game5mobile.lineandwater
+i_adm	Advanced Download Manager	com.dv.adm
+i_wamr	WAMR	com.drilens.wamr
+i_calculator_c4b28a	HideU	com.calculator.hideu com.thinkyeah.galleryvault
+i_psiphon_938aa9	Psiphon VPN	com.psiphon3.subscription
+i_background_eraser	Background Eraser	com.handycloset.android.eraser
+i_g_energy	Stickman Warriors	com.stickman.warriors.stickwarriors.dragon.shadow.fight
+i_going_balls	Going Balls	com.pronetis.ironball2
+i_g_dive	Flip Diving	com.motionvolt.flipdiving
+i_imo_hd	imo HD	com.imo.android.imoimhd
+i_g_josh	Josh	com.eterno.shortvideos
+i_antistress	Antistress	com.JindoBlu.Antistress
+i_vita	VITA	com.snowcorp.vita
+i_imdb	IMDb	com.imdb.mobile
+i_geometry_dash_subzero	Geometry Dash SubZero	com.robtopx.geometrydashsubzero
+i_emoji_parachute	Save The Girl	com.xmgame.savethegirl
+i_pi	Pi Network	com.blockchainvault
+i_hpprinteraio_8ea4a2	HP	com.hp.printercontrol
+i_racing_car_7fb4ca	Turbo Driving Racing 3D	com.doodle.turboracing3d com.hyperkani.stuntcarextreme
+i_bb_racing_2	Beach Buggy Racing 2	com.vectorunit.cobalt.googleplay
+i_g_fill	Color Fill 3D	com.gjg.colorfill3d
+i_g_target	Archery Master 3D	com.junerking.archery
+i_file_commander	File Commander	com.mobisystems.fileman
+i_g_slime	Super Slime Simulator	com.dramaton.slime
+i_g_phonecase	Phone Case DIY	com.newnormalgames.phonecasediy
+i_dramawave	DramaWave	com.dramawave.app
+i_soundhound	SoundHound	com.melodis.midomiMusicIdentifier.freemium
+i_emoji_palm_up_hand	Slap Kings	mobi.gameguru.slapkings
+i_g_dual	Dual Space	com.ludashi.dualspace
+i_moy_7	Moy 7	com.frojo.moy7
+i_eyes	Eyes	com.eyesthegame.eyes
+i_g_ttt	Tic Tac Toe Glow	com.arcsys.tictactoe
+i_adobe_express	Adobe Express	com.adobe.spark.post
+i_bilibili	BiliBili -HD Anime, Videos	com.bstar.intl
+i_music_editor	MP3 Cutter and Ringtone Maker	com.atomic.apps.ringtone.cutter
+i_rar	RAR	com.rarlab.rar
+i_g_motorbike_7fb4ca	Racing Moto	com.droidhen.game.racingmoto
+i_g_puffin	Puffin Flash Browser	com.cloudmosa.puffinFree
+i_serasa	Serasa	br.com.serasaexperian.consumidor
+i_g_board	Teacher Simulator	com.syubestgames.teachersimulator
+i_numpuz	Numpuz	com.dopuz.klotski.riddle
+i_g_mp3_87a987	Music Player MP3 (Lite)	mbinc12.mb32b
+i_kahoot	Kahoot! Play & Create Quizzes	no.mobitroll.kahoot.android
+i_auto_clicker	Auto Clicker	com.truedevelopersstudio.automatictap.autoclicker
+i_minecraft_c5c9c5	Mini Block Craft	mini.block.craft.free.mc
+i_bandlab	BandLab	com.bandlab.bandlab
+i_g_dumbbell	Workout for Women	women.workout.female.fitness
+i_screen_recorder_e46876	Screen Recorder Video Recorder	recorder.screenrecorder.videoeditor
+i_archero	Shooting Archery	com.allenmm.archery com.cg.archery
+i_browser_8ba4b0	Proxy Browser	proxy.browser.unblock.sites.proxybrowser.unblocksites
+i_g_castle	Evony	com.topgamesinc.evony
+i_g_bmx	BMX Boy	com.game.BMX_Boy
+i_turkcell	Turkcell	com.ttech.android.onlineislem
+i_emoji_candy	Candy Manor	candymanor.homedesign.match3
+i_g_zhead	Stupid Zombies	com.gameresort.stupidzombies
+i_g_trophy	Rooter	com.threesixteen.app
+i_bowmasters	Bowmasters	com.playgendary.bowmasters
+i_pluto_tv	Pluto TV	tv.pluto.android
+i_jigsaw_938aa9	Magic Jigsaw Puzzles－Games HD	com.bandagames.mpuzzle.gp
+i_vidio	Vidio	com.vidio.android
+i_dr_driving_c4b28a	Dr. Driving 2	com.ansangha.drjb
+i_g_thief	Thief Puzzle	com.weegoon.thiefpuzzle
+i_g_rollball_b6927b	Unblock Ball	roll.unblock.ball.block.puzzle
+i_lamar_idle_vlogger	Lamar	com.advant.streamer
+i_emoji_helicopter_a292a3	Gunship Strike 3D	com.wordsmobile.gunship
+i_microsoft_translator	Microsoft Translator	com.microsoft.translator
+i_car_parking_b6927b	Dr. Parking 4	com.ansangha.drparking4 com.bettergames.real.drivingschool.simulator
+i_emoji_birthday_cake	Talking Ginger 2	com.outfit7.gingersbirthdayfree com.cocoplay.sweet.bakery
+i_height_increase_workout	Height Increase Workout	increaseheightworkout.heightincreaseexercise.tallerexercise
+i_truck_a292a3	Truckers of Europe 3	com.WandaSoftware.TruckersofEurope3 com.ovilex.eurotruckdriver com.Pulsar.GrandTruckSimulator2
+i_shahid	MBC Shahid	net.mbc.shahid
+i_g_road	Dancing Road Color Balls Match	com.amanotes.pamadancingroad
+i_music_8ea4a2	Default Music Player	com.musicplayer.music com.soundryt.music
+i_emoji_cat_7fb4ca	Cat Runner	com.solou.catendless.run
+i_qr_938aa9	QR code reader&QR code Scanner	tw.mobileapp.qrcode.banner
+i_cleaner	Phone Cleaner	myfiles.filemanager.fileexplorer.cleaner
+i_apple_music	Apple Music	com.apple.android.music
+i_g_plate	Vehicleinfo	com.vehicle.rto.vahan.status.information.register
+i_parrot	Talking Pierre the Parrot	com.outfit7.talkingpierrefree
+i_sonic_boom	Sonic Boom Dash	com.sega.sonicboomandroid
+i_g_eraser	DOP 2	com.playstrom.dop2
+i_g_beat_e46876	mAst	com.mast.status.video.edit
+i_g_scanner	Airport Security	com.sunsetgames.bordersecurity
+i_emoji_party_popper	Saya Lite	video.like.lite
+i_muslim_pro_e46876	Wemu	com.fyxtech.muslim
+i_camera_7fb4ca	HD Camera for Android	photo.android.hd.camera
+i_g_crowd	Count Masters	freeplay.crowdrun.com
+i_g_crack	Broken Screen Prank	com.crack.screen.prank.bfun
+i_g_harbor	Gossip Harbor	com.mergegames.gossipharbor
+i_zello	Zello PTT Walkie Talkie	com.loudtalks
+i_g_bullet	Mr Bullet	com.lionstudios.mrbullet
+i_emoji_bus_stop	Subway Bus Rush Runner	com.playappking.busrush
+i_wifi	WPSApp	com.themausoft.wpsapp
+i_2_player_games	2 Player games	com.JindoBlu.TwoPlayerGamesChallenge
+i_g_nail	Hello Kitty Nail Salon	com.budgestudios.HelloKittyNailSalon
+i_checkers_8ba4b0	Checkers	com.dimcoms.checkers
+i_mi_store	Mi Store	com.mi.global.shop
+i_bubble_pop_c4b28a	Bubble Shooter Rainbow	com.blackout.bubble
+i_mparivahan	NextGen mParivahan	com.nic.mparivahan
+i_piano_tiles	Piano Fire	beatmaker.edm.musicgames.PianoGames
+i_piano_938aa9	Piano Kids	com.orange.kidspiano.music.songs com.smule.magicpiano
+i_iq_option	IQ Option	com.iqoption
+i_g_castle_87a987	Disney Magic Kingdoms	com.gameloft.android.ANMP.GloftDYHM
+i_g_skateboard	Sky Roller	com.topchopgames.skyroller
+i_piano_87a987	ORG 24	com.sofeh.android.musicstudio3 com.joytunes.simplypiano com.eyu.piano
+i_status_sticker_saver	Status, Sticker Saver	com.lazygeniouz.saveit
+i_vix	ViX	com.univision.prendetv
+i_ometv	OmeTV	omegle.tv
+i_offline_games	Offline Games	com.media720.games2020
+i_pocolauncher	POCO Launcher 2.0	com.mi.android.globallauncher
+i_opera_news	Opera News	com.opera.app.news
+i_sketchbook	Sketchbook	com.adsk.sketchbook
+i_fingerprint	App Lock	applock.lockapps.fingerprint.password.lockit
+i_emoji_convenience_store	My Mini Mart	com.KisekiGames.smart
+i_mountain_bike_xtreme_c4b28a	Racing Fever	mobi.gameguru.racingfevermoto com.ig.moto.racing com.x3m.tx4 com.turborilla.MadSkillsMotocross2
+i_g_voxel_7fb4ca	RealmCraft	com.tellurionmobile.realmcraft
+i_g_slide_7fb4ca	Uphill Rush Water Park Racing	com.spilgames.UphillRush
+i_tower_war	Tower War	games.vaveda.militaryoverturn
+i_ninja_arashi	Ninja Arashi	com.blackpanther.ninjaarashi
+i_dainik_bhaskar	Hindi News by Dainik Bhaskar	com.ak.ta.dainikbhaskar.activity
+i_google_authenticator	Google Authenticator	com.google.android.apps.authenticator2
+i_miremote	Mi Remote controller	com.duokan.phone.remotecontroller
+i_video_mp3_converter	Video MP3 Converter	com.fundevs.app.mediaconverter
+i_the_baby_in_yellow	The Baby In Yellow	com.TeamTerrible.BabyInYellow
+i_google_fit	Google Fit	com.google.android.apps.fitness
+i_guitar	Real Guitar	com.gismart.guitar
+i_music_alt_1	Ringtone Maker	com.herman.ringtone
+i_g_bump	Color Bump 3D	com.colorup.game
+i_g_star	West Gunfighter	com.cg.cowboy
+i_emoji_airplane	Flight Simulator	com.i6.FlightSimulatorAirplane3D
+i_g_lipstick	Monster High Beauty Salon	com.crazylabs.monster.high
+i_state_io	State.io	io.state.fight
+i_g_flame	Chingari	io.chingari.app
+i_flightradar24	Flightradar24 Flight Tracker	com.flightradar24free
+i_emoji_heart	Love Balls	com.supertapx.lovedots
+i_amaze_go	Amaze GO!	com.oakever.arrows
+i_g_wifi	WIFI WPS WPA TESTER	com.tester.wpswpatester
+i_nfl	NFL	com.gotv.nflgamecenter.us.lite
+i_g_dino	Merge Master	com.fusee.MergeMaster
+i_besoccer	BeSoccer	com.resultadosfutbol.mobile
+i_my_supermarket_simulator_3d	My Supermarket Simulator 3D	com.playspare.supermarket.store.simulator
+i_call_filter	Verizon Call Filter	com.vzw.ecid
+i_digilocker	DigiLocker	com.digilocker.android
+i_granny_3	Granny 3	com.DVloper.Granny3
+i_emoji_hamburger_938aa9	Burger Please!	io.supercent.burgeridle
+i_walk_band	Walk Band	com.gamestar.pianoperfect
+i_recorder_c4b28a	Easy Voice Recorder	com.coffeebeanventures.easyvoicerecorder
+i_telcel	Telcel	com.telcel.contenedor
+i_yandex_with_alice	Яндекс	com.yandex.searchapp
+i_wetv	WeTV	com.tencent.qqlivei18n
+i_mediaplayer_e46876	MP3 Downloader	com.atpc
+i_samsung_gift_indonesia	Samsung Gift Indonesia	com.srin.indramayu
+i_video_downloader_87a987	Video Downloader	free.video.downloader.freevideodownloader
+i_khatabook	Khatabook Credit Account Book	com.vaibhavkalpe.android.khatabook
+i_qr_e46876	QR Code Scanner & Scanner App	qrcodescanner.barcodescanner.qrscanner.qrcodereader qrcodereader.barcodescanner.scan.qrscanner
+i_pdf_file_b6927b	PDF Reader App	pdfreader.pdfviewer.officetool.pdfscanner com.documentreader.documentapp.filereader
+i_pdf_file_87a987	PDF Reader	com.ezt.pdfreader.pdfviewer
+i_mymetro	myMetro	com.nuance.nmc.sihome.metropcs
+i_woodturning	Woodturning	com.BallGames.Woodturning
+i_bouncemasters	Bouncemasters	com.playgendary.sportmasters
+i_downloads	Downloader	downloader.vitmate.downloaderapp
+i_inshare	File Sharing	sharefiles.sharemusic.shareapps.filetransfer
+i_mivo	Mivo	ins.story.unfold
+i_crex	CREX	in.cricketexchange.app.cricketexchange
+i_mountain_bike_xtreme_b6927b	Moto X3M Bike Race Game	air.com.aceviral.motox3m com.yg.bike.racinggame
+i_pixellab	PixelLab	com.imaginstudio.imagetools.pixellab
+i_ridmik_keyboard	Ridmik Keyboard	ridmik.keyboard
+i_stickman_hook	Stickman Hook	com.mindy.grap1
+i_ippb_mobile	IPPB Mobile Banking	com.iexceed.appzillon.ippbMB
+i_letter_uppercase_square_n	네이버	com.nhn.android.search
+i_off_the_road	OTR	com.dogbytegames.offtheroad
+i_office	Document Reader & PDF Editor	all.documentreader.filereader.office.viewer
+i_piano_tiles_8ea4a2	Piano Music Go-EDM Piano Games	com.joyjourney.PianoWhiteGo
+i_diskdigger	DiskDigger photo/file recovery	com.defianttech.diskdigger
+i_offline_games_c4b28a	Offline Games	com.JindoBlu.OfflineGames
+i_paramount_plus	Paramount+	com.cbs.ca
+i_easycut	EasyCut	com.video.editor.greattalent
+i_tiktok_studio	TikTok Studio	com.ss.android.tt.creator
+i_expressvpn	ExpressVPN	com.expressvpn.vpn
+i_worm_87a987	Snake Lite	com.snake.io.slither.worms
+i_phonepe_business	PhonePe Business UPI, Loan App	com.phonepe.app.business
+i_plex	Plex	com.plexapp.android
+i_heart	Neon Love Theme	com.ikeyboard.theme.neon.love
+i_mi_telcel	Mi Telcel	com.speedymovil.wire
+i_camera_pro_c4b28a	BeautyCam-AI Photo Editor	com.meitu.meiyancamera
+i_woodoku	Woodoku	com.tripledot.woodoku
+i_miremote_b6927b	Universal TV Remote Control	codematics.universal.tv.remote.control
+i_fitpro	fitpro	cn.xiaofengkj.fitpro
+i_emoji_soccer_ball_e46876	Pro League Soccer	com.rasugames.pls com.icarus.carball
+i_myat_and_t	AT&T	com.att.myWireless
+i_shield_87a987	Lemon VPN	com.free.unlimited.lemon.vpn com.security.xvpn.z35kb
+i_beowulfweather	ASUS Weather	com.asus.weathertime
+i_truck_c4b28a	Truckers of Europe 2	europe.truck.simulator2
+i_lock_87a987	App Lock	applock.lockapps.fingerprint.password.applocker
+i_tank_8ba4b0	Massive Warfare	com.tinybytes.massivewarfare2
+i_bottle_jump	Bottle Flip 3D	pampam.ibf2
+i_myasus	MyASUS	com.asus.ia.asusapp
+i_phone_b6927b	에이닷 전화	com.skt.prod.dialer
+i_camera_pro_8ea4a2	HD Camera	hd.camera com.motorola.camera5
+i_8_ball_pool_a292a3	Pool Billiards offline	com.andregal.android.poolbilliard com.git.carromking
+i_da_fit	Da Fit	com.crrepa.band.dafit
+i_spider_fighter_2	Spider Fighter 2	com.starplay.spider.fighter3d
+i_tanglemaster3d	Tangle Master 3D	com.rollic.tanglemaster3D
+i_gps_map_camera	GPS Map Camera	com.gpsmapcamera.geotagginglocationonphoto
+i_bible_87a987	Bible App for Kids	com.bible.kids
+i_bottle_jump_8ba4b0	Bottle Jump 3D	com.games.bottle
+i_stealth_master	Stealth Master	com.stealthgame.master
+i_deepseek	DeepSeek	com.deepseek.chat
+i_cpuz	CPU-Z	com.cpuid.cpu_z
+i_games_87a987	Kick & Break The Ragdoll Games	com.playflix.kick.breakragdoll.games
+i_mediaplayer_b6927b	HD Video Player All Formats	com.rocks.music.videoplayer
+i_trivago	trivago	com.trivago
+i_google_family_link_7fb4ca	Family Link parental controls	com.google.android.apps.kids.familylinkhelper
+i_samsung_shop	Samsung Shop	com.samsung.ecomm.global.in
+i_titan_war	Save the Doge	com.miracle.savethedoge.an
+i_radio_8ea4a2	LiveOne	com.slacker.radio
+i_video_downloader_e46876	Video Downloader HD	com.hdvideodownloader.downloaderapp
+i_stickermaker_c4b28a	Personal stickers for WhatsApp	com.dstukalov.walocalstoragestickers
+i_material_flashlight_7fb4ca	Flashlight	com.peacock.flashlight
+i_block_puzzle_7fb4ca	Jigsaw Puzzles	com.block.jigsaw.puzzle.gallery com.blockpuzzle.jewel.diamond
+i_moto_secure	Moto Secure	com.motorola.securityhub
+i_chess_87a987	Chess	com.llx.chess
+i_wearos	Wear OS by Google Smartwatch	com.google.android.wearable.app
+i_emoji_face_smile	Emoji Puzzle!	com.demin.emojipuzzle
+i_opencamera	Open Camera	net.sourceforge.opencamera
+i_penghemat_status	Status Saver	statussaver.statusdownloader.downloadstatus.videoimagesaver
+i_share_karo	ShareKaro Lite	share.sharekaro.pro
+i_verizon_cloud	Verizon Cloud	com.vcast.mediamanager
+i_racing_car_b6927b	Drive Zone	com.drivezone.car.race.game com.tbegames.and.top_speed_racing com0.Company.ProductName1 com.parkourrace.game com.dancing.smash.hop.game.tiles.circles.beat.piano.beatracing
+i_livetalk	Livetalk	com.bingo.livetalk
+i_hypic	Hypic	com.xt.retouchoversea
+i_imo_lite	imo Lite -video calls and chat	com.imo.android.imoimlite
+i_piano_a292a3	Real Piano	com.bilkon.easypiano
+i_emoji_soccer_ball_c4b28a	Crazy Kick! Fun Football game	com.orbitalknight.ridiculousfreekick
+i_pizza_8ea4a2	Masha and the Bear Pizza Maker	com.devgame.masha.and.bear.pizzeria.games
+i_start	Start	com.celltick.lockscreen
+i_bubble_pop_a292a3	Bubble Shooter	com.bubbleshooter.popbubbles.shootbubblesgame
+i_move_to_ios	Move to iOS	com.apple.movetoios
+i_penup	PENUP	com.sec.penup
+i_apple_tv	Apple TV	com.apple.atve.androidtv.appletv
+i_edevlet	e-Devlet Kapısı	tr.gov.turkiye.edevlet.kapisi
+i_kayac_number_master	Number Master	com.kayac.level_up_number
+i_my_device	My Device by HMD	com.hmdglobal.support
+i_2_3_4_player_games_c4b28a	1 2 3 4 Player Games	com.JindoBlu.FourPlayers
+i_bus_a292a3	Modern Bus Simulator	com.gzl.drivebus.parking.game
+i_bicycle	BMX Cycle Extreme Bicycle Game	com.pf.bmx.cycle.games.extreme.bicycle.games se.illusionlabs.touchgrindbmx2
+i_piano_tiles_a292a3	Piano Star	com.piano.tiles.music.game.circles.dancing.beat.magictiles piano.game.music.beat.tiles
+i_metrozone	MetroZone	com.metropcs.metrozone
+i_clock_c5c9c5	ASUS Digital Clock & Widget	com.asus.deskclock
+i_digital_secure	Verizon Protect	com.securityandprivacy.android.verizon.vms
+i_tic_tac_toe	Tic Tac Toe 2 Player	onetap.game.tictactoe
+i_ready_for	Smart Connect	com.motorola.mobiledesktop
+i_anydesk	AnyDesk Remote Desktop	com.anydesk.anydeskandroid
+i_news	News Suite by Sony	com.sony.nfx.app.sfrc
+i_simpledraw	Coloring Games	com.rvappstudios.kids.coloring.book.color.painting
+i_s_lime	S LIME	com.srin.garut
+i_map	GPS, Maps, Driving Directions	com.maps.voice.navigation.traffic.gps.location.route.driving.directions
+i_voicemail	T-Mobile Visual Voicemail	com.tmobile.vvm.application
+i_sound_amplifier	Sound Amplifier	com.google.android.accessibility.soundamplifier
+i_piano_8ba4b0	Learn Piano	com.pianokeyboard.learnpiano.playmusic.instrument
+i_petal_maps	Petal Maps	com.huawei.maps.app
+i_minecraft_steve_a292a3	Village City Life Building	com.game.minicraft.village
+i_smart_tutor	Smart Tutor for SAMSUNG Mobile	com.rsupport.rs.activity.rsupport.aas2
+i_tic_tac_toe_938aa9	Tic Tac Toe	com.cdg.tictactoe
+i_camera_a292a3	Moto Camera 3	com.motorola.camera3 com.photo.android.camera com.hmdglobal.app.camera
+i_honor_health	Honor Health	com.hihonor.health
+i_claro	Claro	com.claroColombia.contenedor
+i_my_health	My Health	com.transsion.healthlife
+i_my_honor	My Honor	com.hihonor.phoneservice
+i_oneplus_weather	OnePlus Weather	net.oneplus.weather
+i_mi_mover	Mi Mover	com.miui.huanji
+i_device_pulse	Device Pulse	com.tracfone.preload.accountservices
+i_daily_board	Daily Board	com.samsung.android.homemode
+i_device_help	AT&T Device Help	com.att.dh
+i_recorder_8ba4b0	Recorder	com.motorola.audiorecorder com.media.bestrecorder.audiorecorder
+i_osaifu_keitai	おサイフケータイ アプリ	com.felicanetworks.mfm.main
+i_folder_secure	Secure folder	com.motorola.securevault
+i_samsung_tv_plus	Samsung TV Plus	com.samsung.android.tvplus
+i_google_pixel_buds	Google Pixel Buds	com.google.android.apps.wearables.maestro.companion
+i_family_space	Family Space	com.motorola.spaces
+i_samsung_pay	Samsung Pay	com.samsung.android.rajaampat
+i_xpark	XPARK	com.infinix.xpark
+i_clock_938aa9	OneplusClock	com.oneplus.deskclock
+i_moto_unplugged	Moto Unplugged	com.motorola.om
+i_kids_space	Google Kids Space	com.google.android.apps.kids.home
+i_origin_health	Origin Health	com.vivo.exhealth
+i_usb_backup	USB Backup	com.sec.android.autobackup
+i_myxl	myXL	com.apps.MyXL
+i_csr_racing_2	CSR 2 Realistic Drag Racing	com.naturalmotion.customstreetracer2
+i_kredivo	Kredivo	com.finaccel.android
+i_meuinss	Meu INSS	br.gov.dataprev.meuinss
+i_pagbank	Banco PagBank	br.com.uol.ps.myaccount
+i_jmo	JMO (Jamsostek Mobile)	com.bpjstku
+i_pixverse	PixVerse	com.pixverseai.pixverse
+i_seabank	SeaBank	id.co.bankbkemobile.digitalbank
+i_revolut	Revolut	com.revolut.revolut
+i_nequi_colombia	Nequi Colombia	com.nequi.MobileApp
+i_call_of_duty_c4b28a	Call of Duty	com.garena.game.codm
+i_falloutshelter	Fallout Shelter	com.bethsoft.falloutshelter
+i_line_lets_get_rich	LINE Let's Get Rich	com.linecorp.LGGRTHN
+i_lien_quan_mobile_a292a3	Garena RoV	com.garena.game.kgth
+i_yango	Yango	com.yandex.yango
+i_branch	Branch	com.branch_international.branch.branch_demo_android
+i_hikconnect	Hik-Connect	com.connect.enduser
+i_al_quran_indonesia	Al Quran Indonesia	com.andi.alquran.id
+i_max_messenger	MAX	ru.oneme.app
+i_axismobile	Axis Mobile	com.axis.mobile
+i_fampay	FamApp by Trio	com.fampay.in
+i_credit_karma	Intuit Credit Karma	com.creditkarma.mobile
+i_bima	bima+ -Buy Pulsa/Package- Tri	com.linkit.bimatri
+i_beowulfweather_8ea4a2	Meteored	aplicacion.tiempo
+i_cred	CRED	com.dreamplug.androidapp
+i_supermoney	super.money	money.super.payments
+i_suno	Suno	com.suno.android
+i_poker	Zynga Poker- Texas Holdem Game	com.zynga.livepoker
+i_101_okey_plus	101 Okey Plus Rummy Board Game	net.peakgames.Yuzbir
+i_my_singing_monsters	My Singing Monsters	com.bigbluebubble.singingmonsters.full
+i_trust_wallet	Trust	com.wallet.crypto.trustapp
+i_noisefit	NoiseFit	com.noisefit
+i_rise_of_kingdoms	Rise of Kingdoms	com.lilithgame.roc.gp
+i_duckduckgo	DuckDuckGo, optional Duck.ai	com.duckduckgo.mobile.android
+i_weather_b6927b	Weather & Clock Widget	com.devexpert.weather
+i_turk_telekom	Türk Telekom	com.tmob.AveaOIM
+i_characterai	Character AI	ai.character.app
+i_wild_rift	League of Legends	com.riotgames.league.wildrift
+i_browser_7fb4ca	Dolphin Browser	mobi.mgeek.TunnyBrowser
+i_shield_c5c9c5	Now VPN	com.now.vpn
+i_webvideocaster	Web Video Cast	com.instantbits.cast.webvideo
+i_csr_racing	CSR Racing	com.naturalmotion.csrracing
+i_my_vodafone	Ana Vodafone	com.emeint.android.myservices com.vodafone.selfservis
+i_garanti_bbva	Garanti BBVA Mobile	com.garanti.cepsubesi
+i_iheartradio	iHeart	com.clearchannel.iheartradio.controller
+i_instamart	Instamart	in.swiggy.android.instamart
+i_claro_movel	Minha Claro	com.nvt.cs
+i_summoners_war	Summoners War	com.com2us.smon.normal.freefull.google.kr.android.common
+i_traveloka	Traveloka	com.traveloka.android
+i_pedidosya	PedidosYa	com.pedidosya
+i_word_scenery	Word Cookies!	com.bitmango.go.wordcookies
+i_youla	Youla. Buy and sell easily	com.allgoritm.youla
+i_yu_gi_oh	Yu-Gi-Oh! Duel Links	jp.konami.duellinks
+i_solitaire_a292a3	Solitaire Grand Harvest	net.supertreat.solitaire
+i_365scores	365Scores	com.scores365
+i_alarmy	Alarmy	droom.sleepIfUCan
+i_etsy	Etsy	com.etsy.android
+i_chase	Chase Mobile	com.chase.sig.android
+i_bukalapak	Bukalapak	com.bukalapak.android
+i_klarna	Klarna	com.myklarnamobile
+i_db_legends	DRAGON BALL LEGENDS	com.bandainamcoent.dblegends_ww
+i_gacha_club	Gacha Club	air.com.lunime.gachaclub
+i_wise	Wise	com.transferwise.android
+i_keepsafe	Private Photo Vault	com.kii.safe
+i_musixmatch	Musixmatch Dynamic Lyrics	com.musixmatch.android.lyrify
+i_toogoodtogo	Too Good To Go	com.app.tgtg
+i_hearthstone	Hearthstone	com.blizzard.wtcg.hearthstone
+i_naukricom	Naukri	naukriApp.appModules.login
+i_kinopoisk	Кинопоиск－фильмы，сериалы，спорт	ru.kinopoisk
+i_planet_vpn	Planet Free VPN  Super Proxy	com.freevpnplanet
+i_hepsiburada	Hepsiburada	com.pozitron.hepsiburada
+i_emoji_brain_8ea4a2	Brain Who? Tricky Riddle Tests	com.braindom2riddle
+i_casas_bahia	Casas Bahia	com.novapontocom.casasbahia
+i_kotak811	Kotak Bank	com.kotak811mobilebankingapp.instantsavingsupiscanandpayrecharge
+i_shadow_fight_4	Shadow Fight 4	com.nekki.shadowfightarena
+i_wallapop	Wallapop	com.wallapop
+i_maps_2	Sygic	com.sygic.aura
+i_mysmartfren	mySF. #AppJagoan	com.smartfren
+i_railyatri	Train App	com.railyatri.in.mobile
+i_salatuk	صلاتك Salatuk (Prayer time)	com.masarat.salati
+i_pokemon_tcgp	Pokémon TCG Pocket	jp.pokemon.pokemontcgp
+i_my_tele2	t2. Новый уровень	ru.tele2.mytele2
+i_goibibo	Goibibo	com.goibibo
+i_maya	Maya	com.paymaya
+i_expedia	Expedia	com.expedia.bookings
+i_adidas_training	adidas Running	com.runtastic.android com.adidas.app
+i_chat_938aa9	Grindr	com.grindrapp.android
+i_microsoft_launcher	Microsoft Launcher	com.microsoft.launcher
+i_archero_938aa9	Archero	com.habby.archero
+i_control_center	Glass Control Panel	com.luutinhit.controlcenter
+i_canarabank	Canara ai1- Mobile Banking App	com.canarabank.mobility
+i_pupg_new_state	NEW STATE	com.pubg.newstate
+i_capitalone	Capital One Mobile	com.konylabs.capitalone
+i_chess_7fb4ca	Chess	uk.co.aifactory.chessfree
+i_gfx_tool_for_pubg_bgmi	GFX Tool	eu.tsoml.graphicssettings
+i_pnb_one	PNB ONE	com.Version1
+i_zillow	Zillow	com.zillow.android.zillowmap
+i_poker_c4b28a	WSOP Poker	com.playtika.wsop.gp
+i_jw_library	JW Library	org.jw.jwlibrary.mobile
+i_shopeepay	ShopeePay	com.shopeepay.id
+i_mi_fitness	Mi Fitness (Xiaomi Wear)	com.xiaomi.wearable
+i_kingshot	Kingshot	com.run.tower.defense
+i_anghami	Anghami	com.anghami
+i_trebel_music	TREBEL	com.mmm.trebelmusic
+i_etisalat	My etisalat	com.etisalat
+i_onefootball	Soccer Scores	de.motain.iliga
+i_readera	ReadEra	org.readera
+i_mi_home	Xiaomi Home	com.xiaomi.smarthome
+i_badland	BADLAND	com.frogmind.badland
+i_beeline	beeline	ru.beeline.services
+i_banco_pan	Banco PAN	br.com.bancopan.cartoes
+i_memrise	Memrise	com.memrise.android.memrisecompanion
+i_nitro_nation	Nitro Nation	com.creativemobile.nno
+i_emoji_soccer_ball_8ea4a2	Head Soccer	com.dnddream.headsoccer.android com.soccer.football.kick com.SPSoftwareProductions.TheRealJuggle
+i_paotang	เป๋าตัง	com.ktb.customer.qr
+i_weplay_a292a3	WePlay	com.wejoy.weplay
+i_porter	Porter	com.theporter.android.customerapp
+i_instagram_downloader	Video downloader	instagram.video.downloader.story.saver.ig
+i_carinfo	CarInfo	com.cuvora.carinfo
+i_avg_cleaner_b6927b	Avast Cleanup	com.avast.android.cleaner
+i_clue	Clue	com.clue.android
+i_yemeksepeti	Yemeksepeti	com.inovel.app.yemeksepeti
+i_magnit	Магнит	ru.tander.magnit
+i_freecharge	Freecharge UPI & Bill Payments	com.freecharge.android
+i_slots	Bingo Blitz️	air.com.buffalo_studios.newflashbingo
+i_physics_wallah	PW	xyz.penpencil.physicswala
+i_neon	Neon cartão de crédito e conta	br.com.neon
+i_heart_8ba4b0	Choices	com.pixelberrystudios.choices
+i_kotak_bank	Kotak Bank (Old)	com.msf.kbank.mobile
+i_super_sound	Music Audio Editor, MP3 Cutter	com.tianxingjian.supersound
+i_smart_life	SmartLife	com.tuya.smartlife
+i_bca_mobile	BCA mobile	com.bca
+i_palmpay	PalmPay	com.transsnet.palmpay
+i_careem	Careem	com.careem.acma
+i_poweramp	Poweramp Music Player	com.maxmpz.audioplayer
+i_classdojo	ClassDojo	com.classdojo.android
+i_my_robi	My Robi	net.omobio.robisc
+i_bitlife	BitLife	com.candywriter.bitlife
+i_music_you	Hide Photos, Video and App Loc	com.hideitpro
+i_dbz	DRAGON BALL Z DOKKAN BATTLE	com.bandainamcogames.dbzdokkanww
+i_diary	Diary with lock	com.adpog.diary
+i_bob_world	bob World	com.bankofbaroda.mconnect
+i_my_diary_2	My Diary	mydiary.journal.diary.diarywithlock.diaryjournal.secretdiary
+i_mapsme	MAPS.ME	com.mapswithme.maps.pro
+i_word_search_b6927b	4 Pics 1 Word	de.lotum.whatsinthefoto.us
+i_battery	Battery	com.macropinch.pearl
+i_offerup	OfferUp Buy & Sell Marketplace	com.offerup
+i_busuu	Busuu	com.busuu.android.enc
+i_gun_87a987	Shoot Out	com.freeplaysultanov.shootit
+i_truemoney	TrueMoney	th.co.truemoney.wallet
+i_alarm_clock	Alarm Clock Xtreme & Timer	com.alarmclock.xtreme.free
+i_music_7fb4ca	Pi Music Player	com.Project100Pi.themusicplayer com.bestringtonesapps.bestringtonesfree
+i_metatrader_5	MetaTrader 5	net.metaquotes.metatrader5
+i_banco_azteca	Banco Azteca	mx.com.bancoazteca.bazdigitalmovil
+i_cricket_8ea4a2	Real Cricket	com.nautilus.realcricket
+i_emoji_newspaper_8ea4a2	Way2News Daily News App	sun.way2sms.hyd.com com.haaretz com.opentech.haaretz
+i_poly_ai	PolyBuzz	ai.socialapps.speakmaster
+i_survivalcraft	Survivalcraft Demo	com.candyrufusgames.survivalcrafttrial
+i_sahibinden	sahibinden #AlSatKiralaKesfet	com.sahibinden
+i_edadeal	Свои Плюсы Едадил	com.edadeal.android
+i_ovo	OVO	ovo.id
+i_bofa	Bank of America Mobile Banking	com.infonow.bofa
+i_lovoo	LOVOO	net.lovoo.android
+i_opay	OPay	team.opay.pay
+i_nebulous_io	Nebulous.io	software.simplicial.nebulous
+i_cryptomania	Cryptomania —Trading Simulator	app.cryptomania.com
+i_ivi	Иви	ru.ivi.client
+i_firstcry	FirstCry India	fc.admin.fcexpressadmin
+i_noon_shopping	noon Online Shopping & Grocery	com.noon.buyerapp
+i_twodots	Two Dots	com.weplaydots.twodotsandroid
+i_quran	Al QURAN	free.alquran.holyquran com.isysway.free.alquran
+i_just_dance_now	Just Dance Now	com.ubisoft.dance.JustDance
+i_investing	Investing.com	com.fusionmedia.investing
+i_c6bank	C6 Bank	com.c6bank.app
+i_ai_c4b28a	AstroSage Kundli	com.ojassoft.astrosage
+i_funimate	Funimate Video Editor & Maker	com.avcrbt.funimate
+i_wallpapers_a292a3	Pixel 4D Live Wallpapers	helectronsoft.com.live.wallpaper.pixel4d
+i_babbel	Babbel	com.babbel.mobile.android.en
+i_garmin_connect	Garmin Connect	com.garmin.android.apps.connectmobile
+i_survivor_io	Survivor.io	com.dxx.firenow
+i_amazon_photos	Amazon Photos	com.amazon.clouddrive.photos
+i_satusehat	SATUSEHAT Mobile	com.telkom.tracencare
+i_wink	Wink	com.meitu.wink
+i_theants	The Ants	com.star.union.planetant
+i_nike_run_club	Nike Run Club	com.nike.plusgps
+i_gopro_quik	GoPro Quik	com.gopro.smarty
+i_doodle_jump	Doodle Jump	com.lima.doodlejump
+i_hotels_com	Hotels.com	com.hcom.android
+i_tv_938aa9	Cast for Chromecast & TV Cast	com.casttv.castforchromecast.screencast
+i_kleinanzeigen	Kleinanzeigen	com.ebay.kleinanzeigen
+i_mistplay	MISTPLAY	com.mistplay.mistplay
+i_bombsquad	BombSquad	net.froemling.bombsquad
+i_flixbus	FlixBus	de.flixbus.app
+i_tennis_7fb4ca	3D Tennis	com.cg.tennis
+i_pedometer_step_counter_a292a3	Pedometer	com.tayu.tau.pedometer
+i_volume	Volume Booster GOODEV	com.goodev.volume.booster
+i_ad_block	FREE ADBLOCKER BROWSER	com.hsv.freeadblockerbrowser
+i_nimo_tv	Nimo TV-Live Stream & Fun	com.huya.nimo
+i_alfred_camera	AlfredCamera Home Security app	com.ivuu
+i_prisma	Prisma Art Effect Photo Editor	com.neuralprisma
+i_tripcom	Trip.com	ctrip.english
+i_quora	Quora	com.quora.android
+i_dailymotion	Dailymotion Social Video App	com.dailymotion.dailymotion
+i_jazzworld	SIMOSA	com.jazz.jazzworld
+i_arena_breakout	Arena Breakout	com.proximabeta.mf.uamo
+i_fasting_tracker	Fasting	bodyfast.zero.fastingtracker.weightloss
+i_widgets_and_themes	Transparent clock and weather	com.droid27.transparentclockweather
+i_tradingview	TradingView	com.tradingview.tradingviewapp
+i_simple_radio	Simple Radio	com.streema.simpleradio
+i_pedometer	Pedometer	pedometer.stepcounter.calorieburner.pedometerforwalking
+i_rave	Rave	com.wemesh.android
+i_app_lock	AppLock	com.sp.protector.free
+i_number_4	4shared	com.forshared.files
+i_bittorrent	BitTorrent- Torrent Downloads	com.bittorrent.client
+i_fing	Fing	com.overlook.android.fing
+i_heart_938aa9	Mamba Dating App	ru.mamba.client com.millecrepestudios.couplelife
+i_photoeditor_b6927b	PhotoDirector	com.cyberlink.photodirector com.iudesk.android.photo.editor com.photoappworld.cut.paste.photo
+i_modern_warships	Modern Warships	com.Shooter.ModernWarships
+i_netshoes	Netshoes	br.com.netshoes.app
+i_hh	hh	ru.hh.android
+i_coinbase	Coinbase	com.coinbase.android
+i_venmo	Venmo	com.venmo
+i_quizlet	Quizlet	com.quizlet.quizletandroid
+i_mondly_languages	Mondly	com.atistudios.mondly.languages
+i_rodeo_stampede	Rodeo Stampede	com.yodo1.rodeo.safari
+i_calculator_87a987	Calculator Plus with History	com.digitalchemy.calculator.freedecimal
+i_ai_8ea4a2	Learn English, Spanish	com.codeway.aitutor
+i_weather_a292a3	Weather Live°	com.apalon.weatherlive.free
+i_cube_acr	Call Recorder	com.catalinagroup.callrecorder
+i_mcafee_security	McAfee	com.wsandroid.suite
+i_office_e46876	Document Reader	alldocumentreader.office.viewer.filereader
+i_cross_math	Crossmath	math.puzzle.games.crossmath.number.puzzles.free
+i_emoji_airplane_8ba4b0	Airport City transport manager	com.gameinsight.airport
+i_nonogram	Nonogram.com	com.easybrain.nonogram
+i_ai_chat	Chatbot AI	com.codespaceapps.aichat
+i_testbook	Testbook	com.testbook.tbapp
+i_screen_recorder_87a987	Screen Recorder	vidma.screenrecorder.videorecorder.videoeditor.pro
+i_zara	Zara	com.inditex.zara
+i_2248	2248	com.inspiredsquare.jupiter
+i_telegram_plus	Plus Messenger	org.telegram.plus
+i_yazio	Yazio	com.yazio.android
+i_aa	aa	com.aa.generaladaptiveapps
+i_talkie	Talkie	com.weaver.app.prod
+i_mobile_print	Canon PRINT	jp.co.canon.bsd.ad.pixmaprint
+i_nxt	Union ease	com.infrasoft.uboi
+i_epson_iprint	Epson iPrint	epson.print
+i_tether	TP-Link Tether	com.tplink.tether
+i_emoji_hamburger_87a987	Burger	com.magmamobile.game.Burger com.cookingcity.chef.kitchen.craze.fever
+i_slots_b6927b	Huuuge Casino 777 Slots Games	com.huuuge.casino.slots
+i_plato	Plato	com.plato.android
+i_backgrounderaser	Background Eraser Photo Editor	photoeditor.cutout.backgrounderaser
+i_emoji_chicken	Chicken Gun	com.chaloapps.roosterrudy
+i_always_visible_volume_button	Volume Booster	volumebooster.soundspeaker.louder
+i_cleaner_e46876	Clean Master Ultra Security	cmu.cleanmaster.new.app
+i_gallery_e46876	Gallery	gallery.hidepictures.photovault.lockgallery photography.blackgallery.android
+i_worldbox	WorldBox	com.mkarpenko.worldbox
+i_loop_infinity	Infinity Loop	com.balysv.loop
+i_yaweather	Yandex Weather & Rain Radar	ru.yandex.weatherplugin
+i_word_search_938aa9	Zen Word	kidultlovin.word.zen
+i_windy	Windy.com	com.windyty.android
+i_cookingmama	Cooking Mama	jp.co.ofcr.cm00
+i_jblheadphones	JBL Headphones	jbl.stc.com
+i_facetune	Facetune	com.lightricks.facetune.free
+i_themes	Themes	com.thegosa.miuithemes
+i_emoji_soccer_ball_c5c9c5	Mini Football	com.miniclip.minifootball
+i_band	BAND	com.nhn.android.band
+i_shop	Shop	com.shopify.arrive
+i_pedometer_step_counter_938aa9	Step Tracker	steptracker.healthandfitness.walkingtracker.pedometer
+i_forest	Forest	cc.forestapp
+i_picturethis	PictureThis	cn.danatech.xingseus
+i_lyft	Lyft	me.lyft.android
+i_whoscall	Whoscall	gogolook.callgogolook2
+i_mytelenor	My Telenor	com.telenor.pakistan.mytelenor
+i_flipaclip	FlipaClip	com.vblast.flipaclip
+i_lenskart	Lenskart	com.lenskart.app
+i_buildings_for_minecraft_pe	Building Mods for Minecraft	com.electricfoal.buildingsformcpe
+i_livin_by_mandiri	Livin' by Mandiri	id.bmri.livin
+i_pdf_file_8ba4b0	PDF Reader	pdf.reader.pdfviewer.pdfeditor
+i_yape	Yape	com.bcp.innovacxion.yapeapp
+i_qanda	QANDA	com.mathpresso.qanda
+i_letter_uppercase_square_k	Kate Mobile for VK	com.perm.kate_new_6
+i_rush_royale	Rush Royale	com.my.defense
+i_ziraat_mobile	Ziraat Mobile	com.ziraat.ziraatmobil
+i_fotmob	FotMob	com.mobilefootie.wc2010
+i_apna	apna	com.apnatime
+i_unimote	Universal TV Remote Control	sensustech.universal.tv.remote.control
+i_fiio_cast	Screen Mirroring	com.studiosoolter.screenmirroring.miracast.apps
+i_solitaire_87a987	Spider Solitaire	com.mobilityware.spider
+i_racing_car_8ba4b0	Race Max Pro	game.revani.racemaxpro
+i_video_to_audio	Video to MP3	mp3videoconverter.videotomp3.videotomp3converter
+i_block_puzzle_a292a3	Block Crush!	com.wood.block.sudoku.puzzle.bm
+i_emoji_scooter	Baemin	com.sampleapp
+i_squad_busters	Squad Busters	com.supercell.squad
+i_mp3_snijder_and_beltoon_maker	MP3 Cutter and Ringtone Maker	ringtone.maker.mp3.cutter.audio
+i_tiktok_downloader	Download video TT no watermark	tiktok.video.downloader.nowatermark.tiktokdownload
+i_shield_8ba4b0	Snap VPN	free.vpn.unblock.proxy.vpnpro
+i_internet_speed_meter	Internet Speed Meter Lite	com.internet.speed.meter.lite
+i_qiwi	Qplus	ru.mw
+i_volleyball	The Spike Cross	com.daerisoft.thespikerm
+i_bicycle_e46876	Touchgrind BMX	se.illusionlabs.bmx
+i_widgets_and_themes_8ba4b0	ThemeKit	com.themekit.widgets.themes
+i_pixel_car_racer	CarX Drift Racing 2	com.carxtech.carxdr2
+i_myt_muzik	LMR	com.lmr.lfm
+i_bus_8ba4b0	Coach Bus Simulator	com.ovilex.coachbussimulator
+i_smartnews	SmartNews	jp.gocro.smartnews.android
+i_malwarebytes	Malwarebytes	org.malwarebytes.antimalware
+i_dazn	DAZN	com.dazn
+i_cryptocom	Crypto.com	co.mona.android
+i_wikipedia	Wikipedia	org.wikipedia
+i_tata_play	Tata Play Smart	com.ryzmedia.tatasky
+i_smartlauncher	Smart Launcher 6 ‧ Home Screen	ginlemon.flowerfree
+i_okcupid	OkCupid Dating	com.okcupid.okcupid
+i_durak	Durak Online	com.rstgames.durak
+i_yandex_market	Яндекс Маркет	ru.beru.android
+i_x_icon_changer	X Icon Changer	io.hexman.xiconchanger
+i_autoscout24	AutoScout24	com.autoscout24
+i_stickers	Sticker Maker	com.photoappworld.photo.sticker.creator.wastickerapps
+i_paytm_for_business	Paytm for Business	com.paytm.business
+i_k_plus	K PLUS	com.kasikorn.retail.mbanking.wap
+i_bank_1	Banco will	br.com.meupag
+i_tamam_keyboard_saudi	تمام لوحة المفاتيح العربية	com.ziipin.softkeyboard.saudi
+i_calculator_a292a3	Calculator Lock	com.calculator.lock.hide.photo.video
+i_radarbot	Radarbot	com.vialsoft.radarbot_free
+i_yelp	Yelp	com.yelp.android
+i_vk_video	VK Video	com.vk.vkvideo
+i_ea_sports_fc_companion	EA SPORTS FC 27 Companion	com.ea.gp.fifaultimate
+i_pdf_file_c4b28a	PDF Reader	com.trustedapp.pdfreaderpdfviewer
+i_alto	Alto's Adventure	com.noodlecake.altosadventure
+i_photoeditor_8ba4b0	Photo Studio	com.kvadgroup.photostudio
+i_peacock	Peacock TV	com.peacocktv.peacockandroid
+i_equalizer	Music Volume EQ	hr.podlanica
+i_instagram_downloader_e46876	All Video Downloader & Browser	instasaver.videodownloader.photodownloader.repost
+i_firetv	Amazon Fire TV	com.amazon.storm.lightning.client.aosp
+i_oitube	OiTube	com.skipads.oitube.official
+i_newsbreak	NewsBreak	com.particlenews.newsbreak
+i_coupang	Coupang	com.coupang.mobile
+i_fancode	FanCode	com.dream11sportsguru
+i_epik	EPIK	com.snowcorp.epik
+i_royalsortballpuzzle_87a987	Water Sort Puzzle	water.sort.puzzle.game.color.sorting.free
+i_sniper_a292a3	Kill Shot Bravo	com.hotheadgames.google.free.ks2 com.jtsniper.game wild.west.sniper
+i_number_match	Number Match	com.easybrain.number.puzzle.game
+i_sniper_87a987	Ninja’s Creed	ninja.creed.sniper.real3d.action.free.android
+i_magic_widgets_87a987	Color Widgets, Theme	colorwidgets.ios.widget.topwidgets
+i_fake_gps	Fake GPS location	com.lexa.fakegps
+i_snapmint	0% EMI Shopping App	com.snapmint.customerapp
+i_airdroid	AirDroid	com.sand.airdroid
+i_google_chrome_beta	Chrome Beta	com.chrome.beta
+i_screen_recorder_938aa9	Screen Recorder	vidma.screenrecorder.videorecorder.videoeditor.lite
+i_next	Krungthai NEXT	ktbcs.netbank
+i_nagad	Nagad	com.konasl.nagad
+i_car_parking_a292a3	Drive and Park	com.parking.game
+i_solitaire_c4b28a	Solitaire + Card Game by Zynga	com.kathleenOswald.solitaireGooglePlay beetles.puzzle.solitaire
+i_cashify	Cashify	com.reglobe.cashify
+i_mecharena	Mech Arena	com.plarium.mechlegion
+i_polaris_office	Polaris Office	com.infraware.office.link
+i_calm	Calm	com.calm.android
+i_quran_e46876	Quran for Android	com.quran.labs.androidquran
+i_planner_5d	Planner 5D	com.planner5d.planner5d
+i_sniper_7fb4ca	Zombie Hunter	com.generamobile.zhunter.gp com.foursgames.camouflagesniper
+i_keyboard_87a987	Neon LED Keyboard	com.cutestudio.neonledkeyboard
+i_paypay	PayPay	jp.ne.paypay.android.app
+i_1dm	1DM	idm.internet.download.manager
+i_livescore	LiveScore	com.livescore
+i_widgetable	Widgetable	com.widgetable.theme.android
+i_mountain_bike_xtreme_87a987	Moto Wheelie 3D	com.netfreegames.mw3d
+i_cnn	CNN	com.cnn.mobile.android.phone
+i_emoji_airplane_938aa9	Airline Commander	it.rortos.realflight
+i_video_mp3_converter_e46876	Video to MP3 Converter	mp3videoconverter.videotomp3converter.audioconverter
+i_clock_87a987	Clock Vault-Hide Photos,Videos	ws.clockthevault
+i_alarm_clock_c4b28a	Simple Alarm Clock	ar.com.basejuegos.simplealarm
+i_royalsortballpuzzle_8ea4a2	Get Color	com.zm.watersort
+i_annelids	Annelids	cz.gdmt.AnnelidsDemo
+i_mods_addons_for_minecraft_pe	Mods AddOns for Minecraft PE	com.ultimategamestudio.mcpecenter.mods
+i_phonto	Phonto	com.youthhr.phonto
+i_calces	Scientific calculator plus 991	advanced.scientific.calculator.calc991.plus
+i_autodoc	AUTODOC	de.autodoc.gmbh
+i_my_boy	My Boy! Lite	com.fastemulator.gbafree
+i_schoolboy_runaway	SCHOOLBOY RUNAWAY	com.LinkedSquad.SchoolBoyRunaway
+i_appmgr_iii	AppMgr III (App 2 SD)	com.a0soft.gphone.app2sd
+i_solitaire_e46876	Solitaire	com.lemongame.klondike.solitaire at.ner.SolitaireKlondike
+i_royalsortballpuzzle_c4b28a	Color Water Sort Puzzle Games	com.playspare.watersort3d
+i_intelligent_cv	Resume	icv.resume.curriculumvitae
+i_fatsecret	Calorie Counter by fatsecret	com.fatsecret.android
+i_talabat	talabat	com.talabat
+i_dumb_ways	Dumb Ways to Die	com.popreach.dumbways
+i_dictionary_b6927b	Oxford Dictionary & Thesaurus	com.mobisystems.msdict.embedded.wireless.oxford.dictionaryofenglish
+i_auto_ru	Авто.ру	ru.auto.ara
+i_guitartuna_7fb4ca	Yousician	com.yousician.yousician
+i_brain_it_on	Brain It On!	com.orbital.brainiton
+i_basketball_7fb4ca	Basketball Shoot	com.game.basketballshoot
+i_truck_7fb4ca	Truck Simulator USA	com.ovilex.trucksimulatorusa
+i_merriamwebster_dictionary	Dictionary	com.merriamwebster
+i_armworkout	Arm Workout	armworkout.armworkoutformen.armexercises
+i_pdf_scan	PDF Scanner	com.camscanner.documentscanner.pdfscanner.textscanner.photos.scanner
+i_cajaarena	sand	smellymoo.sand
+i_basketball_8ea4a2	Basket Battle	com.noorgames.basketbattle
+i_kakao_story	KakaoStory	com.kakao.story
+i_yandex_disk	Yandex Disk	ru.yandex.disk
+i_shopback	ShopBack	com.shopback.app
+i_call_recorder	Call Recorder Automatic	il.co.smedia.callrecorder.yoni
+i_calculator_8ea4a2	Calculator Lock	calculatorlock.calculatorvault.photovault.hider
+i_aa_fonts_keyboard	Fonts Keyboard Themes & Emoji	fonts.keyboard.fontboard.stylish
+i_upstox	Upstox Stocks IPO Mutual Funds	in.upstox.app
+i_fr_legends	FR Legends	com.fengiiley.frlegends
+i_basketball_c4b28a	Basketball Battle	com.doubletapsoftware.basketballbattle
+i_cast_to_tv	Cast to TV, Chromecast & Roku	cast.video.screenmirroring.casttotv
+i_cut_the_rope_938aa9	Cut the Rope	com.zeptolab.ctrexperiments.ads
+i_mycanal	CANAL+, Live and catch-up TV	com.canal.android.canal
+i_mybl	Mukto by Banglalink (was MyBL)	com.arena.banglalinkmela.app
+i_wood_screws_games	Wood Nuts & Bolts Puzzle	com.wood.nut.and.bolts.puzzle
+i_pdf_file_e46876	ACE Scanner	pdfscanner.scan.pdf.scanner.free
+i_uc_browser_turbo	UC Turbo- Fast, Safe, Ad Block	com.ucturbo
+i_piano_tiles_8ba4b0	Music Piano 7	com.bunbunstudio.magicblocktiles
+i_bhop_pro	bhop pro	com.begma.bhoppro
+i_audio_editor	Audio Editor & Music Editor	audioeditor.musiceditor.soundeditor.songeditor
+i_trivia_crack_c4b28a	Trivia Crack Retro Quiz	com.etermax.trivia.preguntados2
+i_bobble_ai_keyboard	Bobble AI Keyboard Memes, Gifs	com.touchtalent.bobbleapp
+i_skymap	Sky Map	com.google.android.stardroid
+i_tv_87a987	Rigi TV	com.litvibes
+i_emoji_baseball	BASEBALL 9	us.kr.baseballnine
+i_taxi	Train Taxi	com.train.taxi
+i_tetris	Tetris	com.n3twork.tetris
+i_supermarket_management_simulator	Manage Supermarket Simulator	com.ig.supermarket.manager.simulator
+i_quran_a292a3	القرآن الكريم كامل بدون انترنت	com.simppro.quran.offline
+i_shopping	TikTok Shop Seller Center	com.tiktokshop.seller
+i_aimp	AIMP	com.aimp.player
+i_gtav_manual	Grand Theft Auto V	com.rockstargames.gtavmanual
+i_avg_protection	AVG Protection	com.s.antivirus
+i_ezviz	EZVIZ	com.ezviz
+i_ai_chat_c4b28a	AI Chat	com.chatbot.ai.aichat.openaibot.chat
+i_minecraft_compass	Maps for Minecraft PE	mnw.mcpe_maps
+i_whatsapp_downloader_c4b28a	Status Saver	statussaver.statusdownloader.videodownloader
+i_sun_nxt	Sun NXT	com.suntv.sunnxt
+i_diksha	DIKSHA	in.gov.diksha.app
+i_tractor_a292a3	Farming Simulator 16	com.giantssoftware.fs16
+i_stack	Stack	com.ketchapp.stack
+i_gallery_8ea4a2	Photo Gallery	photo.manager.private.photogallery
+i_moises	Moises	ai.moises
+i_fiio_cast_e46876	Screen Mirroring Cast to TV	com.soomapps.screenmirroring
+i_banggood	Banggood	com.banggood.client
+i_car_parking_c4b28a	Car Driving School Simulator	com.boombitgames.DrivingSchoolParking
+i_music_editor_8ba4b0	Audio MP3 Cutter Mix Converter	com.appzcloud.audioeditor
+i_multiple_accounts	Multiple Accounts	com.excelliance.multiaccounts
+i_eatventure	Eatventure	com.hwqgrhhjfd.idlefastfood
+i_wallpapers_8ba4b0	Wallpapers HD	com.rare.wallpapers
+i_archero_7fb4ca	Archery Clash	archery.clash.tournament
+i_mathway	Mathway	com.bagatrix.mathway.android
+i_kika_keyboard	Kika Keyboard	kika.emoji.keyboard.teclados.clavier
+i_translate_8ea4a2	Translate All Languages	free.translate.all.language.translator
+i_voter_helpline	Voter Helpline	com.eci.citizen
+i_specimen_zero	Specimen Zero	com.specimen.zero.horror.survival
+i_augmented_reality	Artrace	com.draw.sketch.ardrawing.trace.anime.paint
+i_dmss	DMSS	com.mm.android.DMSS
+i_keyboard_a292a3	2026 Keyboard	com.redraw.keyboard
+i_ninja_arashi_2	Ninja Arashi 2	com.blackpanther.ninjaarashi2
+i_yahoo_japan	Yahoo! JAPAN	jp.co.yahoo.android.yjtop
+i_8_ball_pool_b6927b	3D Pool Ball	com.xs.pooltd
+i_prequel	PREQUEL	com.prequel.app
+i_addons_for_minecraft_pe	Addons for Minecraft	com.kayenworks.mcpeaddons
+i_calculator_938aa9	Calculator Lock	calc.gallery.lock
+i_shotcut	AI Video Editor	video.editor.videomaker.effects.fx
+i_car_parking_e46876	Car Out	park.master.car.parking.games
+i_guitar_b6927b	Real Guitar	br.com.rodrigokolb.realguitar
+i_alltrails	AllTrails	com.alltrails.alltrails
+i_ryanair	Ryanair	com.ryanair.cheapflights
+i_color_switch	Color Switch	com.colorswitch.switch2
+i_nykaa_fashion	Nykaa Fashion	com.fsn.nds
+i_block_puzzle_87a987	Block Puzzle	game.puzzle.blockpuzzle
+i_office_7fb4ca	Word Document	com.officedocument.word.docx.document.viewer
+i_google_chat	Google Chat	com.google.android.apps.dynamite
+i_stickers_938aa9	TextSticker for WAStickerApps	com.memeandsticker.textsticker
+i_cookingdom	Cookingdom	com.abi.cook.chill
+i_dbnavigator	DB Navigator	de.hafas.android.db
+i_fonts_8ea4a2	Stylish Fonts Keyboard	com.monotype.android.font.simprosys.stylishfonts
+i_g19_game_booster	Game Mode	com.g19mobile.gamebooster
+i_uefa	UEFA Champions League Official	com.uefa.ucl
+i_google_notebooklm	Gemini Notebook	com.google.android.apps.labs.language.tailwind
+i_video_downloader_b6927b	Video Downloader & Video Saver	downloader.video.download.free
+i_cameraconnect	Canon Camera Connect	jp.co.canon.ic.cameraconnect
+i_fiverr	Fiverr	com.fiverr.fiverr
+i_opera_gx	Opera GX	com.opera.gx
+i_letter_lowercase_square_p	Purplle Online Beauty Shopping	com.manash.purplle
+i_root_checker_basic	Root Checker	com.joeykrim.rootcheck
+i_eokul	MEB E-OKUL VBS	com.meb.vbsmobil
+i_racing_car_a292a3	Stock Car Racing	com.minicades.stockcars com.pixelbite.ga2
+i_music_e46876	Claro música	com.claro.claromusica.latam
+i_kick	KICK	com.kick.mobile
+i_tata_cliq	Tata CLiQ Fashion Shopping	com.tul.tatacliq
+i_level_devil	Level Devil	com.unept.leveldevil
+i_worm_b6927b	Death Worm	com.playcreek.DeathWorm_Free
+i_haunted_dorm	Haunted Dorm	com.haunteddorm.mihuan
+i_chat_7fb4ca	Chat Master!	com.RBSSOFT.HyperMobile
+i_motionleap	Motionleap by Lightricks	com.lightricks.pixaloop
+i_caller_id	Caller ID, Phone Number Lookup	com.callblocker.whocalledme
+i_kodi	Kodi	org.xbmc.kodi
+i_chat_a292a3	Open Chat	open.chat.gpt.aichat.bot.free.app
+i_turbo_vpn_8ba4b0	Melon VPN	com.vpnbottle.melon.free.unblock.fast.vpn
+i_tata_neu	Tata Neu	com.tatadigital.tcp
+i_yoosee	Yoosee	com.yoosee
+i_chat_8ba4b0	Fake Chat ChatsMock Text Prank	com.applylabs.whatsmock.free
+i_mini_militia_8ba4b0	The Grand Mafia	com.yottagames.gameofmafia
+i_qr_a292a3	FreeScan QR Code Scanner	app.qrcode
+i_whatsapp_downloader_938aa9	Status Saver- Video Downloader	recover.deleted.messages.messagesrestore
+i_voicemail_87a987	Call Recorder	call.recorder.automatic.acr
+i_idle_egg_factory	Idle Egg Factory	com.idle.egg.factory.inc.tycoon
+i_gallery_8ba4b0	Galleryit	gallery.photogallery.pictures.vault.album
+i_laban_key	Laban Key	com.vng.inputmethod.labankey
+i_browser_8ea4a2	Browser TV Web	com.tcl.browser
+i_guitar_a292a3	Guitar Band	com.Zeeppo.GuitarBand
+i_brilliant	Zangi	com.beint.zangi
+i_music_87a987	Ringtones for Android Phone	ringtonesforandroidphonefree.ringtones.ringtonessongs.ringtonesapp
+i_todoist	Todoist	com.todoist
+i_2_accounts	2Accounts	com.excelliance.multiaccount
+i_true_skate	Touchgrind Skate 2	se.illusionlabs.skate2 com.miniclip.topskater
+i_gearup_booster	GearUP	com.gearup.booster
+i_wallpapers_7fb4ca	Cutii	com.okappz.girlywallpapers
+i_tds	TDS	com.playstrom.hero.tower
+i_mycricket	myCricket	com.mizmowireless.acctmgt
+i_google_pay_for_business	Google Pay for Business	com.google.android.apps.nbu.paisa.merchant
+i_piano_8ea4a2	My Piano	com.bti.myPiano
+i_tor_browser	Tor Browser	org.torproject.torbrowser
+i_zfont	zFont 3	com.htetznaing.zfont2
+i_map_87a987	NAVER Maps, Navigation	com.nhn.android.nmap
+i_v380_pro	V380 Pro	com.macrovideo.v380pro
+i_expertoption	ExpertOption	com.expertoption
+i_vneid	VNeID	com.vnid
+i_bigo_live_lite	BIGO LIVE Lite	sg.bigo.live.lite
+i_launcher_938aa9	Grand Mobile	com.grand.launcher
+i_royalsortballpuzzle_e46876	Color Water Sort Woody Puzzle	com.no1ornothing.color.water.sort.woody.puzzle
+i_meme_generator	Nextbots backroom Meme Hunters	com.CreaTeamMobile.NextbotsinBackrooms
+i_wps_office_lite	WPS Office Lite	cn.wps.moffice_i18n
+i_color	Picsart Color	com.picsart.draw
+i_bubble_pop_e46876	Bubble Shooter	bubbleshooter.android
+i_ikea	IKEA	com.ingka.ikea.app
+i_grammarly	Grammarly-AI Writing Assistant	com.grammarly.android.keyboard
+i_pi_browser	Pi Browser	pi.browser
+i_material_flashlight_8ea4a2	Flash Alert	com.applus.torch.light.flashlight.flashalert
+i_musclebooster	Muscle Booster Workout Planner	musclebooster.workout.home.gym.abs.loseweight
+i_tenor	GIF Keyboard by Tenor	com.riffsy.FBMGIFApp
+i_emoji_airplane_departure_7fb4ca	Sky Warriors	com.wildlifestudios.jet.airplane.games.sky.warriors
+i_nba	NBA	com.nbaimd.gametime.nba2011
+i_water_sort	Water Color Sort	com.vnstartllc.sort.water
+i_realme_store	realme Store	com.realmestore.app
+i_minecraft_sword_7fb4ca	Tower Craft	com.quantumgames.skyscraper
+i_stickermaker_938aa9	HD Sticker&Pack WAStickersApps	com.style.sticker
+i_titan_war_8ea4a2	Save The Pets	com.bravestars.savethedog.drawgame
+i_block_puzzle_b6927b	Block Puzzle	blockpuzzle.new1010.jewelgames.puzzlegames
+i_office_87a987	Docx Reader	word.office.docxviewer.document.docx.reader
+i_weapon_master	Weapon Master	com.atknsyl.weaponmaster
+i_conecte_sus	Meu SUS Digital	br.gov.datasus.cnsdigital
+i_music_downloader	Video Downloader, Download All	free.video.downloader.converter.music
+i_enabiz	e-Nabız	tr.gov.saglik.enabiz
+i_hryfine	HryFine	com.lianhezhuli.hyfit
+i_yandex_keyboard	Yandex Keyboard	ru.yandex.androidkeyboard
+i_translate_7fb4ca	All Languages Translator	com.mobiletranstorapps.all.languages.translator.free.voice.translation
+i_giphy	GIPHY	com.giphy.messenger
+i_whatsapp_downloader_e46876	Status Saver・Status Downloader	savestatus.videodownloader.storysaver.statuskeeper
+i_shield_e46876	INF VPN	co.infinitevpn.free.proxy
+i_light_it_up	Light-It Up	com.crazylabs.light.it.up
+i_simpledraw_b6927b	Tap Color Pro	coloring.color.number.happy.paint.art.drawing.puzzle com.draw.sketch.ardrawing.paint.anime
+i_scream_go_hero	Scream Go Hero	com.ketchapp.screamhero
+i_parallel_space_87a987	Parallel Space	com.lbe.parallel.intl.arm64
+i_office_8ba4b0	Docs To Go Office Suite	com.dataviz.docstogo
+i_moodle	Moodle	com.moodle.moodlemobile
+i_claro_video	Claro video	com.dla.android
+i_fingerprint_938aa9	App Lock	com.hidephoto.hidevideo.applock
+i_chatruletka	Chatruletka	com.chat.ruletka
+i_baldis_basics_classic	Baldi's Basics Classic	com.BasicallyGames.BaldisBasicsClassic
+i_taobao	Taobao	com.taobao.taobao
+i_ticketmaster	Ticketmaster－Buy, Sell Tickets	com.ticketmaster.mobile.android.na
+i_photoscan	PhotoScan by Google Photos	com.google.android.apps.photos.scanner
+i_camera_e46876	HD Camera	tools.photo.hd.camera com.android.camera2
+i_camscanner_8ea4a2	OKEN	com.cambyte.okenscan
+i_viu_1	Viu	com.viu.phone
+i_gallery_a292a3	Gallery photo	com.threestar.gallery
+i_trexrunner	Dino T-Rex	com.deerslab.dinoTREX
+i_solitaire_8ea4a2	Solitaire	com.agedstudio.card.solitaire.klondike
+i_microsoft_company_portal	Intune Company Portal	com.microsoft.windowsintune.companyportal
+i_talking_tom_gold_run_8ba4b0	Talking Tom Time Rush	com.outfit7.talkingtomtimerush
+i_decision_roulette	Decision Roulette	es.treebit.decisionroulette
+i_okko	Okko	ru.more.play
+i_luzia	Luzia	co.thewordlab.luzia
+i_emoji_dog_face_8ea4a2	Dog Escape	gg.sunday.dog.escape.puzzle
+i_mediaplayer_87a987	Video Player All Format HD	maxplayer.mediaplayer.videoplayer
+i_ahnlab_v3_plus	V3 Mobile Plus	com.ahnlab.v3mobileplus
+i_soundcorset_tuner_and_metronome	Tuner & Metronome	com.soundcorset.client.android
+i_bt_remote	Universal Tv Remote-Cast to TV	com.fineart.universal.tv.remote.control
+i_heart_a292a3	Dating and Chat	com.ihappydate
+i_office_b6927b	Office App-Edit Word, PDF file	com.xdev.docxreader.docx.docxviewer.document.doc.office.viewer.reader.word
+i_stunt_bike_extreme	Stunt Bike Extreme	com.hyperkani.trialbike
+i_quicksupport	TeamViewer QuickSupport	com.teamviewer.quicksupport.market
+i_hiwatchpro	HiwatchPro	com.legend.hiwatchpro.app
+i_pocket_broker	Pocket Broker	com.potradeweb
+i_bicycle_87a987	Mad Skills BMX 2	com.turborilla.bmx2
+i_minecraft_education	Minecraft Education	com.mojang.minecraftedu
+i_tv_8ba4b0	RapidTV	com.rapid.short.tv
+i_canon_print_service	Canon Print Service	jp.co.canon.android.printservice.plugin
+i_videotvsideview	Video & TV SideView	com.sony.tvsideview.phone
+i_epson_print_enabler	Epson Print Enabler	com.epson.mobilephone.android.epsonprintserviceplugin
+i_j_and_t_express	J&T Express Indonesia	com.msd.JTClient
+i_calculator_7fb4ca	Calculator	calculator.currencyconverter.tipcalculator.unitconverter
+i_epic_plane	Epic Plane Evolution	com.WalkTalk.FlightMaster
+i_qr_8ea4a2	QR Scanner	com.appswing.qr.barcodescanner.barcodereader
+i_piano_tiles_e46876	Catch Tiles	com.wingsmob.bluepiano com.dancing.smash.hop.game.tiles.beat.piano.surfer
+i_pizza_938aa9	Pizzaiolo!	com.pizza.dough
+i_royalsortballpuzzle_7fb4ca	Ball Sort	ball.sort.color.puz.game.puzzle
+i_emoji_heart_a292a3	YOYO Decor	com.yoyo.doll.decor.life.home.design.love.match.makeover.games
+i_emoji_cat_face_c4b28a	Duet Cats	com.amanotes.gs.g06
+i_browser_c4b28a	X Browser -Light & Super fast	com.xbrowser.play
+i_offline_games_8ba4b0	NoWiFi	com.qycrazypuzzledom.game
+i_simpledraw_938aa9	Satisfying Coloring	com.gps.draw.flag.coloring.games
+i_whatsapp_downloader_a292a3	Status Saver-Status Downloader	com.wa.status.app.downloader.photo.video.status
+i_activearmor	AT&T ActiveArmor	com.att.mobilesecurity
+i_duomobile	Duo Mobile	com.duosecurity.duomobile
+i_piano_tiles_7fb4ca	Piano Fire 2	beatmaker.edm.musicgames.pianofire2
+i_bus_8ea4a2	Real Bus Simulator	com.ssi.bus.games.bus.simulator
+i_bike	Bike Hop	bike.hop.fall
+i_t_membership	T 멤버십	com.tms
+i_worm_938aa9	Worm Hunt	com.wildspike.wormhunt com.snake.io.slither.merge.fun.game
+i_downloads_a292a3	Downloader by AFTVnews	com.esaba.downloader
+i_themes_c5c9c5	ASUS Themes	com.asus.themeapp
+i_letter_uppercase_square_z_b6927b	Zen Space	com.oneplus.brickmode
+i_piano_tiles_938aa9	Magic Dancing Tiles	com.magic.dancing.tiles.game.piano
+i_voicemail_8ba4b0	Visual Voicemail	com.metropcs.service.vvm
+i_shshow	My AQUOS	sharp.jp.android.makersiteappli
+i_simpledraw_8ea4a2	Drawing Games	com.rvappstudios.kids.drawing.games.coloring.book.paint
+i_messages	＋メッセージ（プラスメッセージ）	com.nttdocomo.android.msg
+i_games_e46876	OnePlus Games	com.oneplus.gamespace
+i_samsung_flow	Samsung Flow	com.samsung.android.galaxycontinuity
+i_at_and_t_cloud	AT&T Personal Cloud	com.att.personalcloud
+i_samsung_secure	S Secure	com.samsung.android.app.sprotect
+i_ai_c5c9c5	HONOR AI Space	com.hihonor.magichome
+i_feedback_c5c9c5	Sony	com.sonymobile.support
+i_clima	Weather	com.zte.weather
+i_find	Samsung Find	com.samsung.android.app.find
+i_moto_note	Moto Note	com.motorola.stylus
+i_docomo_my_daiz	my daiz	com.nttdocomo.android.mascot
+i_ideomobile_maccabi	Maccabi	com.ideomobile.maccabi
+i_clalit	Clalit	clalit.android
+i_leumiwallet	Leumi	com.leumi.leumiwallet
+i_ideomobile_hapoalim	Bank Hapoalim	com.ideomobile.hapoalim
+i_ideomobile_discount	Discount Bank	com.ideomobile.discount
+i_mizrahitefahot_nh	Mizrahi Tefahot	com.MizrahiTefahot.nh
+i_fibi_nativeapp	First International Bank	com.fibi.nativeapp
+i_pepper	Pepper	com.pepper.ldb
+i_pepper_invest	Pepper Invest	com.pepper.invest
+i_meitav_meitavtraderapp	Meitav Trade	il.co.meitav.meitavtraderapp
+i_fmr_meitavtradeapp	Meitav Trade	com.fmr.meitavtradeapp
+i_isracard_hatavot	Isracard	com.isracard.hatavot
+i_onoapps_cal4u	Cal	com.onoapps.cal4u
+i_com_payboxapp	PayBox	com.payboxapp
+i_goldtouch_ynet	ynet	com.goldtouch.ynet
+i_goldtouch_mako	mako	com.goldtouch.mako
+i_mobile_ui	N12	com.channel2.mobile.ui
+i_applicaster_ireshet	Reshet 13	com.applicaster.iReshet
+i_il_ch1	Kan	com.applicaster.il.ch1
+i_alert_meserhadash	Home Front Command	com.alert.meserhadash
+i_emoji_bell	RedAlert	com.red.alert
+i_unicell_pangoandroid	Pango	com.unicell.pangoandroid
+i_gettaxi_android	Gett	com.gettaxi.android
+i_bus_87a987	Line Tracker	com.ravkav
+i_cellcom_mycellcom	Cellcom	com.cellcom.mycellcom
+i_cellcom_cellcomtv	Cellcom tv+	com.cellcom.cellcomtv
+i_tenbis_tbapp	10bis	com.tenbis.tbapp
+i_com_terminalx	Terminal X	com.terminalx
+i_emoji_envelope	Israel Post	com.israelpost.israelpost
+i_monday_monday	monday.com	com.monday.monday
+i_settings	Settings	com.android.settings
+i_slack	Slack	com.Slack
+i_samsung_camera	Camera	com.sec.android.app.camera
+i_google_camera	Camera	com.google.android.GoogleCamera
+i_wolt	Wolt	com.wolt.android
+i_bit	bit	com.bnhp.payments.paymentsapp
+i_samsung_gallery	Gallery	com.sec.android.gallery3d
+i_bitwarden	Bitwarden	com.x8bit.bitwarden
+i_github	GitHub	com.github.android
+i_app_linear	Linear	app.linear
+i_google_play_store	Play Store	com.android.vending
+i_claude	Claude	com.anthropic.claude
+i_moovit	Moovit	com.tranzmate
+i_google_play_console	Play Console	com.google.android.apps.playconsole
+i_phone_8a9a7b	Phone	com.samsung.android.dialer
+i_messages_8ba4b0	Messages	com.samsung.android.messaging
+i_samsung_contacts	Samsung Contacts	com.samsung.android.app.contacts com.samsung.android.contacts
+i_galaxystore	Galaxy Store	com.sec.android.app.samsungapps
+i_samsung_reminder	Samsung Reminder	com.samsung.android.app.reminder
+i_gamelauncher	Gaming Hub	com.samsung.android.game.gamehome
+i_lightbulb	Samsung Tips	com.samsung.android.app.tips
+i_samsung_free	Samsung Free	com.samsung.android.app.spage
+i_arzone	AR Zone	com.samsung.android.arzone
+i_finddevice	Find My Mobile	com.samsung.android.fmm

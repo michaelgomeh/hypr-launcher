@@ -1,0 +1,11 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android" android:width="48dp" android:height="48dp" android:viewportWidth="48" android:viewportHeight="48">
+    <path android:pathData="M18.69 31.24H5.49V14.51h17.9" android:strokeColor="#FFB6927B" android:strokeWidth="2.6" android:strokeLineCap="round" android:strokeLineJoin="round" />
+    <path android:pathData="M17.55 35.3l7.71-27.43a2 2 0 0 1 2.46-1.38l13.33 3.74a2 2 0 0 1 1.38 2.47l-7.71 27.42a2 2 0 0 1-2.46 1.39l-13.33-3.75a2 2 0 0 1-1.38-2.46z" android:strokeColor="#FFB6927B" android:strokeWidth="2.6" android:strokeLineCap="round" android:strokeLineJoin="round" />
+    <path android:pathData="M35.31 38.03l-17.17-4.83" android:strokeColor="#FFB6927B" android:strokeWidth="2.6" android:strokeLineCap="round" android:strokeLineJoin="round" />
+    <path android:pathData="M9.15 20.23a2.33 2.33 0 1 0 4.66 0 2.33 2.33 0 1 0-4.66 0z" android:strokeColor="#FFB6927B" android:strokeWidth="2.6" android:strokeLineCap="round" android:strokeLineJoin="round" />
+    <path android:pathData="M13.23 21.78l0.81 0.71a3.5 3.5 0 0 1 1.18 2.63v0.53a0.95 0.95 0 0 1-0.95 0.95H8.69a0.95 0.95 0 0 1-0.95-0.95v-0.53a3.5 3.5 0 0 1 1.18-2.63l0.81-0.71" android:strokeColor="#FFB6927B" android:strokeWidth="2.6" android:strokeLineCap="round" android:strokeLineJoin="round" />
+    <path android:pathData="M18.15 21.08h11.59a0.6 0.6 0 0 1 0.6 0.6v2.8a0.6 0.6 0 0 1-0.6 0.6h-11.59a0.6 0.6 0 0 1-0.6-0.6v-2.8a0.6 0.6 0 0 1 0.6-0.6z" android:strokeColor="#FFB6927B" android:strokeWidth="2.6" android:strokeLineCap="round" android:strokeLineJoin="round" />
+    <path android:pathData="M18.69 25.08V26.6m10.51-1.52V26.6m-0.56-5.52l-0.72-2.15a1.51 1.51 0 0 0-1.43-1.03h-5.09c-0.65 0-1.22 0.41-1.43 1.03l-0.72 2.15" android:strokeColor="#FFB6927B" android:strokeWidth="2.6" android:strokeLineCap="round" android:strokeLineJoin="round" />
+    <path android:pathData="M27.7 23.08a0.75 0.75 0 1 0 1.5 0 0.75 0.75 0 1 0-1.5 0z" android:fillColor="#FFB6927B" />
+    <path android:pathData="M18.69 23.08a0.75 0.75 0 1 0 1.5 0 0.75 0.75 0 1 0-1.5 0z" android:fillColor="#FFB6927B" />
+</vector>

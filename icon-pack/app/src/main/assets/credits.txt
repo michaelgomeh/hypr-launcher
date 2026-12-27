@@ -1,0 +1,9 @@
+Most icon shapes come from Arcticons by the Arcticons team and contributors (github.com/Arcticons-Team/Arcticons), licensed CC BY-SA 4.0. They were recoloured, thickened and converted to Android vectors here. The icons in this app are shared under the same licence: creativecommons.org/licenses/by-sa/4.0
+
+Some icons were drawn for this pack.
+
+The app list is AndroidRank's most installed apps on Google Play, read on 25 and 26 December 2026, without system services that have no home screen icon. The first 1,000 are complete. After those come more apps with at least 50 million installs, then popular apps in Israel and apps that come with Samsung phones.
+
+The font is JetBrains Mono, under the SIL Open Font License.
+
+App names and logos belong to their owners. This pack is not affiliated with them.
