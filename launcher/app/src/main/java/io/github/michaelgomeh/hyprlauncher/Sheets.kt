@@ -215,8 +215,8 @@ class Sheets(private val a: HomeActivity) {
         val w = iconOf?.let { a.find(it) }; val key = if (w != null) "widget:${w.widgetId}" else about?.takeIf { apps[it] != null } ?: return null; val name = if (w != null) a.nameOf(w) else apps[key]!!.label; val packs = IconPack.installed(a); val use = packs.firstOrNull { it.first == (iconsFrom ?: store.pack) } ?: packs.firstOrNull(); val pack = use?.let { IconPack.load(a, it.first) }
         fun set(v: String?) { store.icons = if (v == null) store.icons - key else store.icons + (key to v); apps.forgetIcon(key); a.dropAppViews(); a.refresh(); a.panel(if (w != null) "item" else "app") }
         val top = a.column(a.button("Use the normal icon") { set(null) }).pad(10, 0, 10, 4)
-        if (pack == null) { top.addView(a.text("Install an icon pack to choose another picture. Any pack made for Nova or ADW works.", 13, C.muted, lines = 4).pad(4, 12)); return frameOf("Icon for $name", top, false) }
         if (packs.size > 1) top.addView(chips(packs.map { p -> a.button(p.second, if (p == use) C.select else C.container) { iconsFrom = p.first; a.panel("icons", true) }.sized(0, WRAP_CONTENT, 1f) }, 2).top(6))
+        if (pack == null || pack.names.isEmpty()) { top.addView(a.text(if (use == null) "Install an icon pack to choose another picture. Any pack made for Nova or ADW works." else "${use.second} doesn't share a list of icons that can be read." + if (packs.size > 1) " Choose another pack." else "", 13, C.muted, lines = 4).pad(4, 12)); return frameOf("Icon for $name", scroll(top), false) }
         var shown = pack.names
         val ad = object : BaseAdapter() {
             override fun getCount() = shown.size; override fun getItem(i: Int) = shown[i]; override fun getItemId(i: Int) = i.toLong()

@@ -70,7 +70,10 @@ object Icons {
 
 /** An installed icon pack in the format that most launchers share. */
 class IconPack private constructor(val pkg: String, private val res: Resources, private val byApp: Map<String, String>) {
-    val names: List<String> by lazy { byApp.values.distinct().sorted() }
+    /** Every picture to choose from: the ones given to apps, and the ones in the pack's own catalogue, which some packs have instead. */
+    val names: List<String> by lazy { (byApp.values + catalogue()).distinct().filter { has(it) }.sorted() }
+    @Suppress("DiscouragedApi") private fun has(n: String) = res.getIdentifier(n, "drawable", pkg) != 0
+    private fun catalogue() = lines(res, pkg, "drawable") { x, out: MutableList<String> -> x.getAttributeValue(null, "drawable")?.let(out::add) }
     fun forApp(key: String): Drawable? = android.content.ComponentName.unflattenFromString(key)?.let { (byApp[it.flattenToString()] ?: byPackage[it.packageName]) }?.let(::named)
     /** Packs often name an activity that the app has since renamed. */
     private val byPackage by lazy { byApp.entries.sortedBy { it.key }.associate { it.key.substringBefore('/') to it.value } }
@@ -86,18 +89,26 @@ class IconPack private constructor(val pkg: String, private val res: Resources, 
             IconPack(pkg, res, kept.read(stamp) ?: read(res, pkg).also { kept.write(stamp, it) })
         }.getOrNull()
 
-        @Suppress("DiscouragedApi") private fun read(res: Resources, pkg: String): Map<String, String> {
-            val id = res.getIdentifier("appfilter", "xml", pkg)
-            return parse(if (id != 0) res.getXml(id) else XmlPullParserFactory.newInstance().newPullParser().apply { setInput(res.assets.open("appfilter.xml"), null) })
+        /** A pack keeps each list compiled or as a plain file. A missing one is empty. */
+        @Suppress("DiscouragedApi") private fun open(res: Resources, pkg: String, name: String): XmlPullParser? = runCatching {
+            val id = res.getIdentifier(name, "xml", pkg)
+            if (id != 0) res.getXml(id) else XmlPullParserFactory.newInstance().newPullParser().apply { setInput(res.assets.open("$name.xml"), null) }
+        }.getOrNull()
+        private fun lines(res: Resources, pkg: String, name: String, each: (XmlPullParser, MutableList<String>) -> Unit): List<String> {
+            val out = ArrayList<String>(); val x = open(res, pkg, name) ?: return out
+            // Hand written lists often have a mistake somewhere. What comes before it still counts.
+            runCatching { while (x.next() != XmlPullParser.END_DOCUMENT) if (x.eventType == XmlPullParser.START_TAG && x.name == "item") each(x, out) }
+            return out
         }
+        private fun read(res: Resources, pkg: String): Map<String, String> = open(res, pkg, "appfilter")?.let(::parse).orEmpty()
         /** Lines read: `<item component="ComponentInfo{package/class}" drawable="name"/>`. */
         fun parse(x: XmlPullParser): Map<String, String> {
             val m = HashMap<String, String>()
-            while (x.next() != XmlPullParser.END_DOCUMENT) if (x.eventType == XmlPullParser.START_TAG && x.name == "item") {
+            runCatching { while (x.next() != XmlPullParser.END_DOCUMENT) if (x.eventType == XmlPullParser.START_TAG && x.name == "item") {
                 val comp = x.getAttributeValue(null, "component")?.substringAfter('{', "")?.substringBefore('}').orEmpty(); val d = x.getAttributeValue(null, "drawable")
                 val full = if ('/' in comp) comp.substringAfter('/').let { cl -> comp.substringBefore('/') + "/" + if (cl.startsWith(".")) comp.substringBefore('/') + cl else cl } else ""
                 if (full.isNotEmpty() && !d.isNullOrEmpty()) m.putIfAbsent(full, d)
-            }
+            } }
             return m
         }
     }

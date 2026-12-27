@@ -148,6 +148,10 @@ class ScreenTest {
         val x = org.xmlpull.v1.XmlPullParserFactory.newInstance().newPullParser().apply { setInput(java.io.StringReader("<resources><scale factor='1'/><item component='ComponentInfo{com.a/com.a.Main}' drawable='one'/><item component='ComponentInfo{com.b/.Main}' drawable='two'/><item component=':BROWSER' drawable='x'/><item component='ComponentInfo{com.c/com.c.M}'/></resources>")) }
         assertEquals(mapOf("com.a/com.a.Main" to "one", "com.b/com.b.Main" to "two"), IconPack.parse(x))
     }
+    @Test fun aPackWithAMistakeKeepsWhatCameBeforeIt() {
+        val x = org.xmlpull.v1.XmlPullParserFactory.newInstance().newPullParser().apply { setInput(java.io.StringReader("<resources><item component='ComponentInfo{com.a/com.a.Main}' drawable='one'/><item component='Tom & Jerry' drawable='x'/></resources>")) }
+        assertEquals(mapOf("com.a/com.a.Main" to "one"), IconPack.parse(x))
+    }
     @Test fun settingsCanBeSearched() { a.panel("settings"); settle(); shot("settings"); (find(a.over) { it is EditText } as EditText).setText("dock size"); settle(); click(byText("Dock size")); assertEquals("set:Bar and dock", a.panel); settle(); shot("set_bar"); a.onBackPressed(); assertEquals("settings", a.panel); a.onBackPressed(); assertNull(a.panel)
         a.panel("set:Look"); settle(); shot("set_look"); a.panel("set:Icons"); click(byText("Icon pack")); assertEquals("packs", a.panel); a.panel("backup"); settle(); shot("backup"); a.closePanel(); a.store.set("drawer", "grid"); a.store.set("barSide", "top"); a.store.set("iconShape", "circle"); a.apps.forgetIcons(); a.restyle(); groups(); settle(); shot("top"); a.panel("drawer"); settle(); shot("drawer_grid") }
     @Test fun lockedLayoutStaysPut() { groups(); a.store.set("locked", true); a.restyle(); settle(); val b = a.items; val p = center("g1"); swipe(f(p[0], p[1], p[0] + 130, p[1] + 100), hold = true); assertEquals(b, a.items); assertNull(a.panel) }

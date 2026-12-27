@@ -17,7 +17,7 @@ android {
         minSdk = 31
         targetSdk = 36
         versionCode = 16
-        versionName = "0.15.1"
+        versionName = "0.16"
     }
     signingConfigs {
         if (keys.isNotEmpty()) create("own") {

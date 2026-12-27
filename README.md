@@ -24,7 +24,7 @@ The screenshots are drawn by the app's own code in a simulated Android, with mad
 
 ## In this repository
 
-- [`launcher/`](launcher): the launcher, version 0.15. Kotlin and Android's own views, with no third-party libraries in the app. Android 12 or later.
+- [`launcher/`](launcher): the launcher, version 0.16. Kotlin and Android's own views, with no third-party libraries in the app. Android 12 or later.
 - [`icon-pack/`](icon-pack): Hypr Icons, a separate icon pack app with line icons for about 2,000 popular apps. It also uses the ADW and Nova icon pack format.
 
 ## Build
