@@ -390,7 +390,14 @@ class ScreenTest {
         val c = center("i1"); val w = a.desk.pages[4].bounds(0, 0, 1, 1).width() / dp; swipe(f(c[0], c[1], (c[0] + 2 * w + 8).toInt(), c[1]), hold = true)
         assertEquals("the app moved", 2, a.desk.pages[4].tiles["i1"]!!.first.x); assertEquals("the hidden tile is kept", setOf("ag", "i1", "mo"), a.items[4].map { it.id }.toSet()); a.store.set("rows", 9); a.refresh(); settle(); assertEquals(0, a.hiddenHere())
     }
-    @Test fun monthFitsAShortGrid() { a.store.set("rows", 4); a.go(3); a.panel("menu"); settle(); click(byText("Month")); assertEquals(listOf(Kind.MONTH), a.items[3].map { it.kind }); assertEquals(0, a.hiddenHere()) }
+    @Test fun monthFitsAShortGrid() { a.store.set("rows", 4); a.go(3); a.panel("widgets"); settle(); click(byText("Month")); assertEquals(listOf(Kind.MONTH), a.items[3].map { it.kind }); assertEquals(0, a.hiddenHere()) }
+    @Test fun theCalendarsAreLauncherWidgets() {
+        a.go(3); a.panel("menu"); settle(); assertFalse(has("Agenda")); assertFalse(has("Month"))
+        a.panel("widgets"); settle(); assertTrue(has("Hypr Launcher")); assertTrue(has("Month")); shot("widgets_own"); click(byText("Agenda")); assertEquals(listOf(Kind.AGENDA), a.items[3].map { it.kind })
+        a.panel("widgets"); settle(); search("month"); assertTrue(has("Month")); assertFalse(has("Agenda")); search("calendar"); assertTrue(has("Agenda")); assertTrue(has("Month"))
+        click(byText("Inside an icon")); assertFalse("a calendar cannot go inside an icon", has("Agenda"))
+        click(byText("On the workspace")); assertTrue(has("Agenda"))
+    }
     @Test fun anUninstalledAppLeavesItsGroup() {
         groups(); val g = a.find("g1")!!; val gone = g.apps[0]; val name = a.apps[gone]!!.label; val v = a.desk.pages[0].tiles["g1"]!!.second; assertNotNull(find(v) { it.contentDescription == name })
         val la = shadowOf(app.getSystemService(LauncherApps::class.java)); la.notifyPackageRemoved(gone.substringBefore('/')); settle()

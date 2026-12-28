@@ -158,9 +158,8 @@ class Sheets(private val a: HomeActivity) {
 
     // ---- menus ----
     private fun menu() = frameOf(store.wsName(a.desk.current), a.column(
-        chips(listOf(a.button("Add app") { a.panel("drawer") }, a.button("Add widget") { a.panel("widgets") }, a.button("Agenda") { a.add(Item("c" + System.nanoTime(), Kind.AGENDA, 0, 0, minOf(3, store.cols), minOf(5, store.rows))) }, a.button("Month") { addMonth() }), 2),
+        chips(listOf(a.button("Add app") { a.panel("drawer") }, a.button("Add widget") { a.panel("widgets") }), 2),
         chips(listOf(a.button("Grid") { a.panel("grid") }, a.button("Gestures") { a.panel("gest") }, a.button("Dock") { a.panel("dock") }, a.button("Rename workspace") { ws = a.desk.current; a.panel("wsname") }), 2), a.button("All settings") { a.panel("settings") }).pad(10, 0, 10, 12), false)
-    private fun addMonth() { val least = minOf(5, store.rows); for (h in store.rows downTo least) { val i = Item("c" + System.nanoTime(), Kind.MONTH, 0, 0, store.cols, h); if (h == least || Grid.fits(i, a.items[a.desk.current], store.cols, store.rows)) { a.add(i); return } } }
 
     private fun item(): View? {
         val i = a.find(a.focus) ?: return null; val v = ArrayList<View>(); val shown = a.desk.pages[a.desk.current].tiles[i.id]?.first ?: i
@@ -364,15 +363,21 @@ class Sheets(private val a: HomeActivity) {
         return frameOf("Gestures on " + apps[key]?.label, a.column(a.text("Works on this app's icon on a workspace, in a group and in the dock. A swipe that is not set does what it does on the desktop.", 12, C.muted, lines = 4).pad(4, 0, 4, 8), *v.toTypedArray()).pad(10, 0, 10, 12), false)
     }
 
-    // ---- widgets from other apps ----
+    // ---- widgets ----
     private var inside = false; private var widgetList: WidgetList? = null
     /** What was typed in the widget list, kept while it is drawn again. */
     private var keepFind: String? = null
+    private fun agenda() = Item("c" + System.nanoTime(), Kind.AGENDA, 0, 0, minOf(3, store.cols), minOf(5, store.rows))
+    private fun addMonth() { val least = minOf(5, store.rows); for (h in store.rows downTo least) { val i = Item("c" + System.nanoTime(), Kind.MONTH, 0, 0, store.cols, h); if (h == least || Grid.fits(i, a.items[a.desk.current], store.cols, store.rows)) { a.add(i); return } } }
+    /** The calendar tiles, offered in the widget list. */
+    private fun own() = listOf(
+        OwnWidget("Agenda", "The next days of your calendar", minOf(3, store.cols), minOf(5, store.rows), { AgendaTile(a, store).apply { load() } }) { a.add(agenda()) },
+        OwnWidget("Month", "A month calendar with your events", store.cols, store.rows, { MonthTile(a, store).apply { load() } }) { addMonth() })
     private fun widgets(pop: Boolean = false): View {
         val into = if (pop) "$gesApp|${pick?.removePrefix("icon:")}" else if (inside) "icon" else "tile"
         val how = if (pop) emptyArray() else arrayOf<View>(chips(listOf(false to "On the workspace", true to "Inside an icon").map { (x, n) -> a.button(n, if (x == inside) C.select else C.container, if (x == inside) C.text else C.muted) { inside = x; keepFind = widgetList?.typed; a.panel("widgets", true) }.apply { isSelected = x == inside } }, 2),
             a.text(if (inside) "Takes one icon's space. A tap opens the widget over the whole screen." else "Shows on the workspace all the time.", 12, C.muted, lines = 2).pad(4, 0, 4, 2))
-        return frameOf(if (pop) "Choose a widget to pop up" else "Add a widget", WidgetList(a, this, how.toList(), keepFind.orEmpty().also { keepFind = null }) { a.addWidget(it, into) }.also { widgetList = it }.view, true)
+        return frameOf(if (pop) "Choose a widget to pop up" else "Add a widget", WidgetList(a, this, how.toList(), if (pop || inside) emptyList() else own(), keepFind.orEmpty().also { keepFind = null }) { a.addWidget(it, into) }.also { widgetList = it }.view, true)
     }
 
     // ---- calendars ----
